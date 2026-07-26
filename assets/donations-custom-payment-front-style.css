@@ -1,0 +1,271 @@
+/**
+ * Frontend Styles for Donations & Custom Payment Plugin
+ * 
+ * @package Donations_Custom_Payment
+ * @version 7.7.0
+ */
+
+/* Payment Form Container.
+   Colors come from CSS variables set inline per-site (with the fallbacks
+   below). Direction is inherited from the page (set per locale via is_rtl()),
+   so the form is RTL on RTL languages and LTR otherwise. */
+.donations-custom-payment-container {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    background: var(--cpf-form-bg, #ffffff) !important;
+}
+
+/* Form Title */
+.cpf-form-title {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--cpf-title-color, #333333) !important;
+}
+
+/* Preset Amounts Grid */
+.cpf-preset-amounts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Preset Amount Buttons */
+.cpf-preset-btn {
+    padding: 8px;
+    border: none;
+    background: var(--cpf-preset-bg, #f9f9f9) !important;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    font-size: 14px;
+    color: var(--cpf-preset-color, #333333) !important;
+}
+
+.cpf-preset-btn:hover {
+    background: #e7f3ff;
+    transform: translateY(-2px);
+}
+
+.cpf-preset-btn.active {
+    background: #007cba;
+    color: white;
+}
+
+/* Form Groups */
+.cpf-form-group {
+    margin-bottom: 25px;
+}
+
+/* Form Labels */
+.cpf-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    color: var(--cpf-label-color, #333333) !important;
+}
+
+/* Form Inputs */
+.cpf-input {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+    background-color: var(--cpf-input-bg, #ffffff) !important;
+    color: var(--cpf-input-color, #333333) !important;
+}
+
+.cpf-input:focus {
+    outline: none;
+    border-color: #007cba;
+    box-shadow: 0 0 0 3px rgba(0, 124, 186, 0.1);
+}
+
+/* Submit Button */
+.cpf-submit-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    background: var(--cpf-btn-bg, #007cba) !important;
+    color: var(--cpf-btn-text, #ffffff) !important;
+}
+
+.cpf-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 124, 186, 0.3);
+    filter: brightness(1.1);
+}
+
+.cpf-submit-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.cpf-loading {
+    display: none;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.cpf-spinner {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ffffff;
+    border-top: 2px solid transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.cpf-error-message {
+    background: #ffe6e6;
+    color: #d32f2f;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 4px solid #d32f2f;
+    font-weight: bold;
+}
+
+.cpf-success-message {
+    background: #e8f5e8;
+    color: #2e7d32;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 4px solid #2e7d32;
+    font-weight: bold;
+}
+
+.cpf-amount-info {
+    font-size: 10px;
+    color: var(--cpf-info-color, #666666) !important;
+    margin-top: 5px;
+}
+
+/* Required field marker */
+.cpf-required {
+    color: #d32f2f;
+}
+
+/* Honeypot: anti-spam field that must stay invisible to humans */
+.cpf-hp-wrap {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* Inline validation error (below the amount field) */
+.cpf-inline-error {
+    background: #ffe6e6;
+    color: #d32f2f;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+    border-left: 4px solid #d32f2f;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.cpf-input-error {
+    border-color: #d32f2f !important;
+    box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.1) !important;
+}
+
+.cpf-description {
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 25px;
+    font-size: 14px;
+    line-height: 1.5;
+    background: var(--cpf-desc-bg, #f8f9fa) !important;
+    color: var(--cpf-desc-color, #495057) !important;
+}
+
+@media (max-width: 600px) {
+    .donations-custom-payment-container {
+        margin: 10px;
+        padding: 20px;
+    }
+    .cpf-preset-amounts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ---------------------------------------------------------------------
+   Custom thank-you message (order-received page)
+--------------------------------------------------------------------- */
+.cpf-thankyou {
+    --cpf-thankyou-accent: #007cba;
+    max-width: 540px;
+    margin: 24px auto;
+    padding: 34px 28px 30px;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #eceef1;
+    border-top: 4px solid var(--cpf-thankyou-accent);
+    border-radius: 14px;
+    box-shadow: 0 6px 26px rgba(0, 0, 0, 0.08);
+}
+
+.cpf-thankyou-badge {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--cpf-thankyou-accent);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.cpf-thankyou-title {
+    margin: 0 0 12px;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #1f2937;
+}
+
+.cpf-thankyou-text {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #4b5563;
+}
+
+@media (max-width: 600px) {
+    .cpf-thankyou {
+        margin: 14px;
+        padding: 26px 20px 22px;
+    }
+}

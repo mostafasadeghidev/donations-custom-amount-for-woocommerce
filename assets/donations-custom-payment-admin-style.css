@@ -1,0 +1,866 @@
+/**
+ * Admin panel styles for Custom Payment Form
+ * 
+ * @package Donations_Custom_Payment
+ * @version 7.7.0
+ */
+
+.cpf-admin-container {
+    max-width: 900px;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.cpf-tabs {
+    border-bottom: 2px solid #e0e0e0;
+    margin-bottom: 30px;
+}
+
+.cpf-tab-nav {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: #f8f9fa;
+    border-radius: 8px 8px 0 0;
+}
+
+.cpf-tab-nav li {
+    margin: 0;
+    border-right: 1px solid #e0e0e0;
+}
+
+.cpf-tab-nav li:last-child {
+    border-right: none;
+}
+
+.cpf-tab-nav a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #666;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-radius: 8px 8px 0 0;
+}
+
+.cpf-tab-nav a:hover {
+    background: #e9ecef;
+    color: #333;
+}
+
+.cpf-tab-nav a.active {
+    background: white;
+    color: #0073aa;
+    border-bottom: 2px solid #0073aa;
+    margin-bottom: -2px;
+}
+
+/* Only hide inactive panels under the "cpf-js-tabs" marker. The marker is set
+   on the container in PHP so the correct single tab shows immediately with no
+   flash of all panels. When JavaScript is disabled a <noscript> block on the
+   page reverses this rule, leaving every panel visible and stacked so the
+   settings page stays fully usable. */
+.cpf-js-tabs .cpf-tab-content {
+    position: absolute !important;
+    left: -99999px !important;
+    top: -99999px !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    width: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+}
+
+.cpf-js-tabs .cpf-tab-content.active {
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    width: auto !important;
+    height: auto !important;
+    overflow: visible !important;
+    display: block !important;
+}
+
+.cpf-admin-section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.cpf-admin-section:last-child {
+    border-bottom: none;
+}
+
+.cpf-admin-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.cpf-admin-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.cpf-admin-textarea {
+    width: 100%;
+    max-width: 600px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    min-height: 80px;
+    resize: vertical;
+}
+
+.cpf-admin-help {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+.cpf-shortcode-box {
+    background: #f0f8ff;
+    border: 1px solid #0073aa;
+    border-radius: 4px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.cpf-shortcode-box code {
+    background: #0073aa;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.cpf-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.cpf-stat-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.cpf-stat-number {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.cpf-stat-label {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Stat card color variants */
+.cpf-stat-card-pink {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.cpf-stat-card-purple {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.cpf-stat-card-green {
+    background: linear-gradient(135deg, #56ab2f 0%, #a8e6cf 100%);
+}
+
+.cpf-stat-card-blue {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+/* Info boxes (blue) */
+.cpf-info-box {
+    background: #e8f4fd;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border-inline-start: 4px solid #007cba;
+}
+
+.cpf-info-box h4 {
+    margin: 0 0 8px 0;
+    color: #007cba;
+}
+
+.cpf-info-box p {
+    margin: 0;
+    font-size: 13px;
+    color: #555;
+}
+
+/* Guide note (green) inside the shortcode box */
+.cpf-guide-note {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 6px;
+    border-inline-start: 4px solid #28a745;
+}
+
+.cpf-guide-note h4 {
+    margin: 0 0 10px 0;
+    color: #28a745;
+}
+
+.cpf-guide-note p {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+}
+
+.cpf-guide-note .cpf-note-muted {
+    margin: 0;
+    font-size: 13px;
+    color: #666;
+}
+
+/* Product status indicators */
+.cpf-status-exists {
+    color: #28a745;
+}
+
+.cpf-status-missing {
+    color: #dc3545;
+}
+
+.cpf-help-highlight {
+    color: #007cba;
+}
+
+/* Product image selector */
+.cpf-image-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cpf-image-preview {
+    width: 80px;
+    height: 80px;
+    border: 2px dashed #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f9f9f9;
+    overflow: hidden;
+}
+
+.cpf-image-preview img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+.cpf-image-placeholder {
+    color: #999;
+    font-size: 12px;
+}
+
+/* ---------------------------------------------------------------------
+   Texts & Titles tab - field grid
+--------------------------------------------------------------------- */
+
+.cpf-section-intro {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #555;
+    max-width: 760px;
+    margin: 0 0 16px;
+}
+
+.cpf-field-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px 28px;
+    margin-top: 10px;
+}
+
+.cpf-field {
+    min-width: 0;
+}
+
+.cpf-field-full {
+    grid-column: 1 / -1;
+}
+
+.cpf-field .cpf-admin-label {
+    margin-bottom: 6px;
+}
+
+/* Inputs fill their grid cell instead of the fixed 400px max */
+.cpf-field .cpf-admin-input,
+.cpf-field .cpf-admin-textarea {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------------------
+   Colors & Design tab - color cards grid
+--------------------------------------------------------------------- */
+
+.cpf-color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.cpf-color-card {
+    border: 1px solid #e2e4e7;
+    border-radius: 10px;
+    background: #fff;
+    padding: 16px;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.cpf-color-card:hover {
+    border-color: #c9ccd1;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.cpf-color-card-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+/* Swatch preview with checkerboard behind the alpha color */
+.cpf-color-swatch {
+    flex: 0 0 auto;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid #dcdcde;
+    position: relative;
+    overflow: hidden;
+    background-image:
+        linear-gradient(45deg, #ccc 25%, transparent 25%),
+        linear-gradient(-45deg, #ccc 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #ccc 75%),
+        linear-gradient(-45deg, transparent 75%, #ccc 75%);
+    background-size: 10px 10px;
+    background-position: 0 0, 0 5px, 5px -5px, -5px 0;
+}
+
+.cpf-color-swatch-fill {
+    position: absolute;
+    inset: 0;
+    background-color: #000;
+}
+
+.cpf-color-card-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #1d2327;
+    line-height: 1.4;
+}
+
+.cpf-color-card-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Native color input, compact and rounded */
+.cpf-color-input {
+    flex: 0 0 auto;
+    width: 46px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    background: none;
+    cursor: pointer;
+}
+
+.cpf-color-input::-webkit-color-swatch-wrapper {
+    padding: 3px;
+}
+
+.cpf-color-input::-webkit-color-swatch {
+    border: none;
+    border-radius: 5px;
+}
+
+.cpf-color-input::-moz-color-swatch {
+    border: none;
+    border-radius: 5px;
+}
+
+.cpf-alpha-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+}
+
+.cpf-alpha-slider {
+    flex: 1;
+    min-width: 60px;
+    height: 8px;
+    -webkit-appearance: none;
+    appearance: none;
+    border-radius: 5px;
+    border: 1px solid #dcdcde;
+    cursor: pointer;
+    background: linear-gradient(to right, transparent, #000);
+}
+
+.cpf-alpha-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #0073aa;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.cpf-alpha-slider::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #0073aa;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.cpf-alpha-value {
+    flex: 0 0 auto;
+    min-width: 42px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: #1d2327;
+    background: #f0f0f1;
+    padding: 3px 6px;
+    border-radius: 5px;
+}
+
+.cpf-color-card-help {
+    margin: 12px 0 0;
+    font-size: 12px;
+    color: #787c82;
+    line-height: 1.5;
+}
+
+/* ---------------------------------------------------------------------
+   Reports tab
+--------------------------------------------------------------------- */
+
+.cpf-system-info {
+    background: #f0f8ff;
+    border: 1px solid #0073aa;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.cpf-system-info .cpf-hpos-on {
+    color: #0073aa;
+}
+
+.cpf-system-info .cpf-hpos-off {
+    color: #666;
+}
+
+.cpf-reports-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* Filters */
+.cpf-filters-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cpf-filters-form {
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.cpf-filter-field {
+    flex: 1;
+    min-width: 200px;
+}
+
+.cpf-filter-field label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.cpf-filter-field select,
+.cpf-filter-field input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.cpf-filter-submit {
+    padding: 8px 20px;
+    background: #007cba;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cpf-filter-clear {
+    padding: 8px 20px;
+    background: #666;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.cpf-filter-clear:hover,
+.cpf-filter-clear:focus {
+    color: #fff;
+}
+
+/* Custom date range fields */
+.cpf-custom-range {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.cpf-custom-range .cpf-filter-field {
+    min-width: 150px;
+}
+
+/* Live search loading state */
+#cpf-orders-results {
+    transition: opacity 0.2s ease;
+}
+
+#cpf-orders-results.cpf-loading-results {
+    opacity: 0.45;
+    pointer-events: none;
+}
+
+.cpf-filter-export {
+    padding: 8px 20px;
+    background: #28a745;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.cpf-filter-export:hover,
+.cpf-filter-export:focus {
+    color: #fff;
+    background: #218838;
+}
+
+/* Orders table */
+.cpf-orders-table-wrap {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cpf-orders-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cpf-orders-table thead tr {
+    background: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.cpf-orders-table th {
+    padding: 15px;
+    text-align: start;
+    font-weight: bold;
+}
+
+.cpf-orders-table td {
+    padding: 12px 15px;
+}
+
+.cpf-orders-table tbody tr {
+    border-bottom: 1px solid #dee2e6;
+}
+
+.cpf-amount-cell {
+    font-weight: bold;
+    color: #28a745;
+}
+
+/* Tracking code badge in the reports table */
+.cpf-code-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #e7f3ff;
+    color: #0073aa;
+}
+
+/* ---------------------------------------------------------------------
+   Guide / Help tab
+--------------------------------------------------------------------- */
+
+.cpf-help-text {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #444;
+    max-width: 760px;
+}
+
+.cpf-help-list {
+    margin: 10px 0 10px 20px;
+    list-style: disc;
+    max-width: 760px;
+}
+
+.cpf-help-list li {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+.cpf-help-subtitle {
+    margin: 20px 0 6px;
+    color: #0073aa;
+}
+
+.cpf-help-code {
+    display: inline-block;
+    background: #0073aa;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    word-break: break-all;
+    direction: ltr;
+    text-align: left;
+}
+
+.cpf-help-table {
+    border-collapse: collapse;
+    margin: 10px 0;
+    width: 100%;
+    max-width: 760px;
+}
+
+.cpf-help-table th,
+.cpf-help-table td {
+    border: 1px solid #e0e0e0;
+    padding: 10px 12px;
+    text-align: start;
+    font-size: 14px;
+}
+
+.cpf-help-table thead th {
+    background: #f8f9fa;
+}
+
+.cpf-help-table code {
+    background: #eef1f4;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+.cpf-help-note {
+    background: #f0f8ff;
+    border-inline-start: 4px solid #0073aa;
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #444;
+    max-width: 760px;
+    margin-top: 15px;
+}
+
+.cpf-help-warning {
+    background: #fff8e5;
+    border: 1px solid #ffe08a;
+    border-inline-start: 4px solid #ffb900;
+    border-radius: 6px;
+    padding: 5px 20px 15px;
+    max-width: 760px;
+}
+
+.cpf-help-warning h3 {
+    color: #8a6d00;
+}
+
+/* Order status badges */
+.cpf-status-badge {
+    color: #fff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    background: #6c757d;
+    white-space: nowrap;
+}
+
+.cpf-status-completed {
+    background: #28a745;
+}
+
+.cpf-status-processing {
+    background: #007cba;
+}
+
+.cpf-status-on-hold {
+    background: #ffc107;
+}
+
+.cpf-status-pending {
+    background: #6c757d;
+}
+
+.cpf-status-cancelled {
+    background: #dc3545;
+}
+
+.cpf-status-refunded {
+    background: #6f42c1;
+}
+
+.cpf-status-failed {
+    background: #dc3545;
+}
+
+.cpf-status-default {
+    background: #6c757d;
+}
+
+.cpf-view-btn {
+    background: #007cba;
+    color: #fff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.cpf-view-btn:hover,
+.cpf-view-btn:focus {
+    color: #fff;
+}
+
+/* Empty state */
+.cpf-empty-state {
+    background: #f8f9fa;
+    padding: 40px;
+    text-align: center;
+    border-radius: 8px;
+    border: 2px dashed #dee2e6;
+}
+
+.cpf-empty-state h3 {
+    color: #6c757d;
+    margin: 0 0 10px 0;
+}
+
+.cpf-empty-state p {
+    color: #6c757d;
+    margin: 0;
+}
+
+/* Pagination */
+.cpf-pagination {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cpf-pagination-info {
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.cpf-pagination-controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.cpf-pagination-btn {
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    text-decoration: none;
+    background: #f8f9fa;
+    color: #495057;
+    border: 1px solid #dee2e6;
+}
+
+.cpf-pagination-btn.nav {
+    background: #0073aa;
+    color: #fff;
+    border: none;
+}
+
+.cpf-pagination-btn.current {
+    background: #0073aa;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+}
+
+.cpf-pagination-btn.disabled {
+    background: #e9ecef;
+    color: #6c757d;
+    border: none;
+}
+
+.cpf-pagination-ellipsis {
+    padding: 8px 4px;
+    color: #6c757d;
+}

@@ -1,0 +1,1118 @@
+# Arabic translation for Donations & Custom Payment
+# Copyright (C) 2026 Mostafa Sadeghi
+# This file is distributed under the same license as the Donations & Custom Payment package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Donations & Custom Payment 7.7.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/donations-custom-payment\n"
+"POT-Creation-Date: 2026-07-25 12:00+0000\n"
+"PO-Revision-Date: 2026-07-25 12:00+0000\n"
+"Last-Translator: Mostafa Sadeghi\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Generator: build_i18n.py\n"
+
+#. Plugin Name of the plugin
+#: donations-custom-payment.php
+msgid "Donations & Custom Amount for WooCommerce"
+msgstr "التبرعات والمبلغ المخصّص لـ WooCommerce"
+
+#. Description of the plugin
+#: donations-custom-payment.php
+msgid ""
+"Let visitors pay a custom amount through WooCommerce - perfect for "
+"donations, fundraising, pay-what-you-want, and installment payments. "
+"Includes a flexible payment form, smart pre-filled links, tracking codes, "
+"and a full reporting system. Use shortcode "
+"[donations_custom_payment_form]."
+msgstr ""
+"اسمح للزوّار بدفع مبلغ مخصّص عبر WooCommerce — مثالي للتبرعات وجمع "
+"التبرعات و«ادفع ما تشاء» ومدفوعات الأقساط. يشمل نموذج دفع مرنًا وروابط "
+"ذكية مملوءة مسبقًا ورموز تتبّع ونظام تقارير كاملًا. استخدم الشورت كود "
+"[donations_custom_payment_form]."
+
+#: includes/views/admin-tab-content.php:120
+msgid "\"Payment For\" Field Label:"
+msgstr "تسمية حقل «الدفع مقابل»:"
+
+#: includes/views/admin-tab-content.php:132
+msgid "\"Tracking Code\" Field Label:"
+msgstr "تسمية حقل «رمز التتبّع»:"
+
+#: includes/views/admin-tab-content.php:140
+msgid ""
+"A message shown to the customer on the \"order received\" page after a "
+"successful payment (only for payments made through this form). Word it to "
+"match your use case - e.g. a warm note for donations, or a confirmation "
+"for installment payments."
+msgstr ""
+"رسالة تُعرض للعميل في صفحة «تم استلام الطلب» بعد الدفع الناجح (فقط "
+"للمدفوعات التي تتم عبر هذا النموذج). صِغها بما يناسب حالتك — مثل ملاحظة "
+"ودّية للتبرعات، أو تأكيد لمدفوعات الأقساط."
+
+#: includes/views/admin-tab-content.php:130
+msgid ""
+"A short code (e.g. an installment contract or a donation campaign) used to "
+"group related payments in reports. It can be pre-filled from a link with "
+"?code=... even while this field is hidden."
+msgstr ""
+"رمز قصير (مثل عقد أقساط أو حملة تبرّع) يُستخدم لتجميع المدفوعات المرتبطة "
+"في التقارير. يمكن ملؤه مسبقًا من رابط باستخدام ?code=... حتى عندما يكون "
+"هذا الحقل مخفيًا."
+
+#: includes/views/admin-reports-table.php:66
+msgid "Actions"
+msgstr "إجراءات"
+
+#: includes/views/admin-tab-content.php:101
+msgid "Additional description displayed below the amount field..."
+msgstr "وصف إضافي يُعرض أسفل حقل المبلغ…"
+
+#: includes/views/admin-reports.php:47
+msgid "All Orders"
+msgstr "كل الطلبات"
+
+#: includes/views/admin-reports.php:78
+msgid "All Times"
+msgstr "كل الأوقات"
+
+#: includes/class-donations-custom-payment-reports.php:427
+#: includes/views/admin-reports-table.php:57
+msgid "Amount"
+msgstr "المبلغ"
+
+#: includes/views/admin-tab-design.php:32
+msgid "Amount Field"
+msgstr "حقل المبلغ"
+
+#: includes/views/admin-tab-design.php:47
+msgid "Amount Field Label"
+msgstr "تسمية حقل المبلغ"
+
+#: includes/views/admin-tab-content.php:86
+msgid "Amount Field Label:"
+msgstr "تسمية حقل المبلغ:"
+
+#: includes/views/admin-tab-design.php:71
+msgid "Amount Info Text"
+msgstr "نص معلومات المبلغ"
+
+#: includes/views/admin-tab-design.php:51
+msgid "Amount Input Text"
+msgstr "نص إدخال المبلغ"
+
+#: includes/class-donations-custom-payment-helpers.php:231
+msgid "An error occurred. Please try again."
+msgstr "حدث خطأ. يُرجى المحاولة مرة أخرى."
+
+#: includes/views/admin-tab-content.php:118
+msgid ""
+"An optional text field where the payer writes what the payment is for "
+"(e.g. installment number or donation intent). It is saved on the order and "
+"shown in reports."
+msgstr ""
+"حقل نصي اختياري يكتب فيه الدافع سبب الدفع (مثل رقم القسط أو نيّة التبرّع). "
+"يُحفظ في الطلب ويُعرض في التقارير."
+
+#: includes/views/admin-reports.php:106
+msgid "Apply Filter"
+msgstr "تطبيق الفلتر"
+
+#: includes/views/admin-reports.php:65
+msgid "Average Sales"
+msgstr "متوسط المبيعات"
+
+#: includes/views/admin-tab-design.php:33
+msgid "Background color for the amount input field"
+msgstr "لون خلفية حقل إدخال المبلغ"
+
+#: includes/views/admin-tab-design.php:25
+msgid "Background color for the entire form"
+msgstr "لون خلفية النموذج بالكامل"
+
+#: includes/views/admin-tab-design.php:29
+msgid "Background color for the payment button"
+msgstr "لون خلفية زر الدفع"
+
+#: includes/views/admin-tab-design.php:37
+msgid "Background color of the description box"
+msgstr "لون خلفية صندوق الوصف"
+
+#: includes/views/admin-tab-design.php:64
+msgid "Background color of the suggested amount buttons"
+msgstr "لون خلفية أزرار المبالغ المقترحة"
+
+#: includes/views/admin-reports.php:111
+msgid "Clear Filter"
+msgstr "مسح الفلتر"
+
+#: includes/views/admin-tab-design.php:48
+msgid "Color of the amount input field label text"
+msgstr "لون نص تسمية حقل المبلغ"
+
+#: includes/views/admin-tab-design.php:44
+msgid "Color of the main form title text"
+msgstr "لون نص عنوان النموذج الرئيسي"
+
+#: includes/views/admin-tab-design.php:60
+msgid "Color of the text inside the description box"
+msgstr "لون النص داخل صندوق الوصف"
+
+#: includes/views/admin-tab-design.php:56
+msgid "Color of the text on the payment button"
+msgstr "لون النص على زر الدفع"
+
+#: includes/views/admin-tab-design.php:72
+msgid "Color of the text showing minimum and maximum amount"
+msgstr "لون النص الذي يعرض الحد الأدنى والأقصى للمبلغ"
+
+#: includes/views/admin-tab-design.php:52
+msgid "Color of the text that user enters in the amount field"
+msgstr "لون النص الذي يُدخله المستخدم في حقل المبلغ"
+
+#: includes/class-donations-custom-payment-admin.php:443
+msgid "Configure"
+msgstr "إعداد"
+
+#: includes/views/admin-tab-help.php:37
+msgid ""
+"Create a page (for example named \"pay\"), and place this shortcode inside "
+"it:"
+msgstr "أنشئ صفحة (باسم «pay» مثلًا) وضع هذا الشورت كود بداخلها:"
+
+#: includes/class-donations-custom-payment-reports.php:428
+msgid "Currency"
+msgstr "العملة"
+
+#: includes/views/admin-tab-general.php:23
+msgid "Currency:"
+msgstr "العملة:"
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:70
+msgid "Current Currency: %s"
+msgstr "العملة الحالية: %s"
+
+#: includes/class-donations-custom-payment-admin.php:155
+msgid "Custom Amount"
+msgstr "مبلغ مخصّص"
+
+#: includes/class-donations-custom-payment-admin.php:154
+#: includes/class-donations-custom-payment-admin.php:165
+msgid "Custom Amount Settings"
+msgstr "إعدادات المبلغ المخصّص"
+
+#: includes/class-donations-custom-payment-admin.php:79
+#: includes/class-donations-custom-payment-admin.php:86
+#: includes/class-donations-custom-payment-admin.php:134
+#: includes/class-donations-custom-payment-helpers.php:305
+msgid "Custom Payment"
+msgstr "دفع مخصّص"
+
+#: includes/class-donations-custom-payment-admin.php:424
+msgid "Custom Payment Fee"
+msgstr "رسوم الدفع المخصّص"
+
+#: includes/views/admin-reports.php:83
+msgid "Custom Range"
+msgstr "نطاق مخصّص"
+
+#: includes/class-donations-custom-payment-reports.php:425
+#: includes/views/admin-reports-table.php:55
+msgid "Customer Name"
+msgstr "اسم العميل"
+
+#: includes/class-donations-custom-payment-reports.php:431
+#: includes/views/admin-reports-table.php:64
+msgid "Date"
+msgstr "التاريخ"
+
+#: includes/views/admin-tab-design.php:36
+msgid "Description Box"
+msgstr "صندوق الوصف"
+
+#: includes/views/admin-tab-design.php:59
+msgid "Description Text"
+msgstr "نص الوصف"
+
+#: includes/views/admin-tab-content.php:99
+msgid "Description Text:"
+msgstr "نص الوصف:"
+
+#: includes/views/admin-tab-content.php:103
+msgid ""
+"Description text displayed below the amount field. You can write useful "
+"information, guidance, or necessary warnings here."
+msgstr ""
+"نص الوصف الذي يُعرض أسفل حقل المبلغ. يمكنك كتابة معلومات مفيدة أو إرشادات "
+"أو تحذيرات ضرورية هنا."
+
+#: includes/class-donations-custom-payment-core.php:174
+msgid ""
+"Donations & Custom Payment requires WooCommerce to be installed and "
+"activated."
+msgstr "يتطلب التبرعات والمبلغ المخصّص تثبيت وتفعيل WooCommerce."
+
+#: includes/views/admin-tab-help.php:28
+msgid "Donations / fundraising:"
+msgstr "التبرعات / جمع التبرعات:"
+
+#: includes/views/admin-tab-help.php:104
+msgid ""
+"Each installment becomes its own separate order, linked to the others only "
+"by the shared tracking code."
+msgstr ""
+"يصبح كل قسط طلبًا منفصلًا خاصًّا به، مرتبطًا بالأقساط الأخرى فقط عبر رمز "
+"التتبّع المشترك."
+
+#: includes/class-donations-custom-payment-reports.php:426
+#: includes/views/admin-reports-table.php:56
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#: includes/class-donations-custom-payment-helpers.php:229
+msgid "Error adding to cart. Please try again."
+msgstr "خطأ في الإضافة إلى السلة. يُرجى المحاولة مرة أخرى."
+
+#: includes/views/admin-tab-help.php:76
+msgid "Example - donation campaign"
+msgstr "مثال — حملة تبرّع"
+
+#: includes/views/admin-tab-help.php:72
+msgid "Example - installment payment"
+msgstr "مثال — دفع بالأقساط"
+
+#. translators: %s is the minimum amount example
+#: includes/views/form-front.php:70
+msgid "Example: %s"
+msgstr "مثال: %s"
+
+#: includes/views/form-front.php:117
+msgid "Example: MOB-AHM"
+msgstr "مثال: MOB-AHM"
+
+#: includes/views/form-front.php:101
+msgid "Example: Second installment"
+msgstr "مثال: القسط الثاني"
+
+#: includes/views/admin-tab-content.php:149
+msgid ""
+"Example: Thank you for your generous support! Your payment has been "
+"received."
+msgstr "مثال: شكرًا على دعمك السخيّ! لقد تم استلام دفعتك."
+
+#: includes/views/admin-reports.php:117
+msgid "Export CSV"
+msgstr "تصدير CSV"
+
+#: includes/views/admin-tab-design.php:24
+msgid "Form Background"
+msgstr "خلفية النموذج"
+
+#: includes/views/admin-tab-design.php:43
+msgid "Form Title"
+msgstr "عنوان النموذج"
+
+#: includes/views/admin-tab-content.php:72
+msgid "Form Title:"
+msgstr "عنوان النموذج:"
+
+#: includes/views/admin-reports.php:89
+msgid "From:"
+msgstr "من:"
+
+#: includes/views/admin-tab-content.php:62
+#: includes/views/admin-tab-content.php:63
+msgid "Hide"
+msgstr "إخفاء"
+
+#: includes/views/admin-settings-page.php:89
+msgid ""
+"In this example, the amount 55000 is automatically placed in the amount "
+"field."
+msgstr "في هذا المثال، يوضع المبلغ 55000 تلقائيًّا في حقل المبلغ."
+
+#: includes/views/admin-tab-help.php:29
+msgid "Installment payments:"
+msgstr "مدفوعات الأقساط:"
+
+#: includes/views/admin-tab-help.php:102
+msgid ""
+"Installments are tracked by code, not counted automatically. The plugin "
+"groups payments that share a code, but it does not calculate \"how many "
+"installments remain\" for you - you read that from the grouped list."
+msgstr ""
+"يتم تتبّع الأقساط بالرمز، لا عدّها تلقائيًّا. تجمع الإضافة المدفوعات التي "
+"تشترك في رمز واحد، لكنها لا تحسب «كم قسطًا متبقّيًا» نيابةً عنك — تقرأ ذلك "
+"من القائمة المُجمَّعة."
+
+#: includes/views/admin-tab-content.php:120
+msgid "Label displayed above the payment purpose field (you can use emojis)"
+msgstr "التسمية التي تُعرض أعلى حقل سبب الدفع (يمكنك استخدام الإيموجي)"
+
+#: includes/views/admin-tab-content.php:132
+msgid "Label displayed above the tracking code field (you can use emojis)"
+msgstr "التسمية التي تُعرض أعلى حقل رمز التتبّع (يمكنك استخدام الإيموجي)"
+
+#: includes/views/admin-tab-content.php:86
+msgid "Label for the amount input field (you can use emojis)"
+msgstr "تسمية حقل إدخال المبلغ (يمكنك استخدام الإيموجي)"
+
+#: includes/views/admin-reports.php:81
+msgid "Last Month"
+msgstr "الشهر الماضي"
+
+#: includes/views/admin-tab-general.php:67
+msgid "Last Updated:"
+msgstr "آخر تحديث:"
+
+#: includes/views/admin-reports.php:80
+msgid "Last Week"
+msgstr "الأسبوع الماضي"
+
+#: includes/views/admin-reports.php:82
+msgid "Last Year"
+msgstr "العام الماضي"
+
+#: includes/views/admin-tab-help.php:77
+msgid "Leave the amount out so supporters choose it, and use a campaign code:"
+msgstr "اترك المبلغ فارغًا ليختاره الداعمون، واستخدم رمز حملة:"
+
+#: includes/views/admin-tab-general.php:25
+msgid "Left"
+msgstr "يسار"
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:60
+msgid "Maximum Amount (%s)"
+msgstr "الحد الأقصى للمبلغ (%s)"
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:43
+msgid "Maximum Amount (%s):"
+msgstr "الحد الأقصى للمبلغ (%s):"
+
+#: includes/views/admin-tab-content.php:89
+msgid "Maximum Text:"
+msgstr "نص الحد الأقصى:"
+
+#: includes/views/admin-tab-general.php:47
+msgid "Maximum payment amount by users"
+msgstr "الحد الأقصى لمبلغ الدفع من المستخدمين"
+
+#. translators: %s is the maximum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:219
+msgid "Maximum payment amount is %s."
+msgstr "الحد الأقصى لمبلغ الدفع هو %s."
+
+#: includes/class-donations-custom-payment-helpers.php:338
+msgid "Maximum:"
+msgstr "الحد الأقصى:"
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:54
+msgid "Minimum Amount (%s)"
+msgstr "الحد الأدنى للمبلغ (%s)"
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:33
+msgid "Minimum Amount (%s):"
+msgstr "الحد الأدنى للمبلغ (%s):"
+
+#: includes/views/admin-tab-content.php:88
+msgid "Minimum Text:"
+msgstr "نص الحد الأدنى:"
+
+#: includes/views/admin-tab-general.php:37
+msgid "Minimum payment amount by users"
+msgstr "الحد الأدنى لمبلغ الدفع من المستخدمين"
+
+#. translators: %s is the minimum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:215
+msgid "Minimum payment amount is %s."
+msgstr "الحد الأدنى لمبلغ الدفع هو %s."
+
+#: includes/class-donations-custom-payment-helpers.php:337
+msgid "Minimum:"
+msgstr "الحد الأدنى:"
+
+#: includes/views/admin-tab-general.php:78
+msgid "Name displayed in cart and invoice"
+msgstr "الاسم الذي يُعرض في السلة والفاتورة"
+
+#: includes/views/admin-reports.php:102
+msgid "Name, email, order #, amount, code or \"Payment For\"..."
+msgstr "الاسم أو البريد أو رقم الطلب أو المبلغ أو الرمز أو «الدفع مقابل»…"
+
+#: includes/views/admin-reports-table.php:182
+#: includes/views/admin-reports-table.php:185
+msgid "Next →"
+msgstr "التالي →"
+
+#: includes/class-donations-custom-payment-assets.php:187
+#: includes/views/admin-tab-general.php:100
+msgid "No Image"
+msgstr "لا توجد صورة"
+
+#: includes/views/admin-reports-table.php:118
+msgid ""
+"No orders have been registered in the selected time range or with the "
+"searched keyword."
+msgstr ""
+"لم تُسجَّل أي طلبات في النطاق الزمني المحدّد أو بالكلمة المفتاحية المبحوث "
+"عنها."
+
+#: includes/views/admin-settings-page.php:101
+msgid "Note:"
+msgstr "ملاحظة:"
+
+#: includes/views/admin-settings-page.php:98
+msgid ""
+"Note: the \"Payment For\" field must be enabled in the settings for the "
+"description to be filled in."
+msgstr "ملاحظة: يجب تفعيل حقل «الدفع مقابل» في الإعدادات ليتم ملء الوصف."
+
+#: includes/views/admin-tab-content.php:64
+msgid "Optional"
+msgstr "اختياري"
+
+#: includes/class-donations-custom-payment-reports.php:424
+#: includes/views/admin-reports-table.php:54
+msgid "Order Number"
+msgstr "رقم الطلب"
+
+#: includes/views/admin-tab-help.php:92
+msgid ""
+"Orders created through this plugin are also marked in the WooCommerce "
+"Orders list (the \"Custom Payment\" column shows the code), so you can "
+"spot them at a glance."
+msgstr ""
+"تُوسَم الطلبات المُنشأة عبر هذه الإضافة أيضًا في قائمة طلبات WooCommerce "
+"(يعرض عمود «الدفع المخصّص» الرمز)، لتتعرّف عليها بنظرة واحدة."
+
+#: includes/views/admin-tab-help.php:52
+msgid "Parameter"
+msgstr "المُعامِل"
+
+#: includes/views/admin-tab-design.php:28
+msgid "Payment Button"
+msgstr "زر الدفع"
+
+#: includes/views/admin-tab-design.php:55
+msgid "Payment Button Text"
+msgstr "نص زر الدفع"
+
+#: includes/views/admin-tab-content.php:74
+msgid "Payment Button Text:"
+msgstr "نص زر الدفع:"
+
+#: includes/class-donations-custom-payment-form.php:289
+#: includes/class-donations-custom-payment-form.php:327
+#: includes/class-donations-custom-payment-reports.php:430
+#: includes/views/admin-reports-table.php:62
+msgid "Payment For"
+msgstr "الدفع مقابل"
+
+#: includes/views/admin-tab-help.php:101
+msgid ""
+"Payments are collected under a single virtual product (\"Custom "
+"Payment\"). They are not linked to your real store products, so product "
+"stock is not reduced and the amount does not appear under a specific "
+"product in WooCommerce sales reports."
+msgstr ""
+"تُجمَع المدفوعات تحت منتج افتراضي واحد («الدفع المخصّص»). وهي غير مرتبطة "
+"بمنتجات متجرك الحقيقية، لذا لا يُخصَم المخزون ولا يظهر المبلغ تحت منتج "
+"معيّن في تقارير مبيعات WooCommerce."
+
+#. translators: %1$s is minimum amount, %2$s is maximum amount, %3$s is currency name
+#: includes/class-donations-custom-payment-assets.php:83
+msgid "Please enter a valid amount between %1$s and %2$s %3$s."
+msgstr "يُرجى إدخال مبلغ صحيح بين %1$s و %2$s %3$s."
+
+#: includes/class-donations-custom-payment-helpers.php:211
+msgid "Please enter an amount."
+msgstr "يُرجى إدخال مبلغ."
+
+#. translators: %s is the maximum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:221
+msgid "Please fill in the payment purpose field."
+msgstr "يُرجى ملء حقل سبب الدفع."
+
+#: includes/class-donations-custom-payment-helpers.php:223
+msgid "Please fill in the tracking code field."
+msgstr "يُرجى ملء حقل رمز التتبّع."
+
+#: includes/class-donations-custom-payment-form.php:189
+msgid "Please install and activate WooCommerce plugin first."
+msgstr "يُرجى تثبيت وتفعيل إضافة WooCommerce أولًا."
+
+#: includes/class-donations-custom-payment-helpers.php:225
+msgid "Please wait a moment and try again."
+msgstr "يُرجى الانتظار لحظة والمحاولة مرة أخرى."
+
+#: includes/class-donations-custom-payment-admin.php:287
+#: includes/class-donations-custom-payment-form.php:116
+msgid "Plugin error: Helper class not found."
+msgstr "خطأ في الإضافة: لم يتم العثور على الفئة المساعِدة."
+
+#: includes/views/admin-tab-general.php:25
+msgid "Position:"
+msgstr "الموضع:"
+
+#: includes/views/admin-tab-help.php:67
+msgid "Pre-fills the \"Payment For\" field."
+msgstr "يملأ حقل «الدفع مقابل» مسبقًا."
+
+#: includes/views/admin-tab-help.php:59
+msgid "Pre-fills the amount field."
+msgstr "يملأ حقل المبلغ مسبقًا."
+
+#: includes/views/admin-tab-help.php:63
+msgid "Pre-fills the tracking code (installment contract or campaign)."
+msgstr "يملأ رمز التتبّع مسبقًا (عقد أقساط أو حملة)."
+
+#: includes/views/admin-tab-content.php:104
+#: includes/views/admin-tab-content.php:152
+msgid "Press Enter for new line. Simple HTML is supported."
+msgstr "اضغط Enter لسطر جديد. يُدعم HTML البسيط."
+
+#: includes/views/admin-tab-general.php:93
+msgid "Product Image:"
+msgstr "صورة المنتج:"
+
+#: includes/views/admin-tab-general.php:73
+msgid "Product Name:"
+msgstr "اسم المنتج:"
+
+#: includes/views/admin-tab-general.php:62
+msgid "Product does not exist"
+msgstr "المنتج غير موجود"
+
+#: includes/views/admin-tab-general.php:60
+msgid "Product exists"
+msgstr "المنتج موجود"
+
+#: includes/views/admin-tab-general.php:106
+msgid "Product image displayed in cart and invoice"
+msgstr "صورة المنتج التي تُعرض في السلة والفاتورة"
+
+#: includes/class-donations-custom-payment-admin.php:428
+msgid "Products related to custom payment form"
+msgstr "المنتجات المرتبطة بنموذج الدفع المخصّص"
+
+#: includes/views/admin-tab-general.php:104
+msgid "Remove Image"
+msgstr "إزالة الصورة"
+
+#: includes/views/admin-reports.php:34
+msgid "Reporting System Status:"
+msgstr "حالة نظام التقارير:"
+
+#: includes/class-donations-custom-payment-admin.php:175
+#: includes/class-donations-custom-payment-admin.php:176
+#: includes/class-donations-custom-payment-admin.php:192
+#: includes/views/admin-settings-page.php:29
+msgid "Reports"
+msgstr "التقارير"
+
+#: includes/views/admin-tab-content.php:119
+msgid "Require \"Payment For\" Field:"
+msgstr "جعل حقل «الدفع مقابل» إلزاميًّا:"
+
+#: includes/views/admin-tab-content.php:131
+msgid "Require \"Tracking Code\" Field:"
+msgstr "جعل حقل «رمز التتبّع» إلزاميًّا:"
+
+#: includes/views/admin-tab-content.php:64
+msgid "Required"
+msgstr "إلزامي"
+
+#: includes/views/admin-tab-general.php:25
+msgid "Right"
+msgstr "يمين"
+
+#: includes/views/admin-tab-general.php:66
+msgid "SKU:"
+msgstr "رمز المنتج (SKU):"
+
+#: includes/views/admin-settings-page.php:136
+msgid "Save Settings"
+msgstr "حفظ الإعدادات"
+
+#: includes/class-donations-custom-payment-helpers.php:209
+msgid "Security error. Please try again."
+msgstr "خطأ أمني. يُرجى المحاولة مرة أخرى."
+
+#: includes/views/admin-tab-general.php:103
+msgid "Select Image"
+msgstr "اختيار صورة"
+
+#. translators: %s is the example amounts
+#: includes/views/admin-tab-general.php:122
+msgid "Separate suggested amounts with commas. Example: %s"
+msgstr "افصل المبالغ المقترحة بفواصل. مثال: %s"
+
+#: includes/views/admin-tab-help.php:73
+msgid ""
+"Set the amount of each installment and use one unique code for the whole "
+"purchase:"
+msgstr "حدّد مبلغ كل قسط واستخدم رمزًا واحدًا فريدًا للشراء بالكامل:"
+
+#: includes/class-donations-custom-payment-admin.php:166
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: includes/class-donations-custom-payment-admin.php:143
+msgid "Settings saved successfully!"
+msgstr "تم حفظ الإعدادات بنجاح!"
+
+#: includes/views/admin-tab-general.php:86
+msgid "Short Description:"
+msgstr "وصف قصير:"
+
+#: includes/views/admin-tab-general.php:89
+msgid "Short product description displayed in cart"
+msgstr "وصف قصير للمنتج يُعرض في السلة"
+
+#: includes/views/admin-tab-content.php:62
+#: includes/views/admin-tab-content.php:63
+msgid "Show"
+msgstr "إظهار"
+
+#: includes/views/admin-tab-content.php:118
+msgid "Show \"Payment For\" Field:"
+msgstr "إظهار حقل «الدفع مقابل»:"
+
+#: includes/views/admin-tab-content.php:130
+msgid "Show \"Tracking Code\" Field:"
+msgstr "إظهار حقل «رمز التتبّع»:"
+
+#: includes/views/admin-tab-content.php:108
+msgid "Show Description:"
+msgstr "إظهار الوصف:"
+
+#: includes/views/admin-tab-content.php:73
+msgid "Show Form Title:"
+msgstr "إظهار عنوان النموذج:"
+
+#: includes/views/admin-tab-content.php:87
+msgid "Show Min/Max Information:"
+msgstr "إظهار معلومات الحد الأدنى/الأقصى:"
+
+#: includes/views/admin-tab-content.php:75
+msgid "Show Suggested Amounts:"
+msgstr "إظهار المبالغ المقترحة:"
+
+#: includes/views/admin-tab-content.php:143
+msgid "Show Thank-You Message:"
+msgstr "إظهار رسالة الشكر:"
+
+#. translators: %1$s: first order number on this page, %2$s: last order number on this page, %3$s: total number of orders
+#: includes/views/admin-reports-table.php:131
+msgid "Showing %1$s to %2$s of %3$s orders"
+msgstr "عرض %1$s إلى %2$s من %3$s طلبات"
+
+#: includes/class-donations-custom-payment-reports.php:432
+#: includes/views/admin-reports-table.php:65
+msgid "Status"
+msgstr "الحالة"
+
+#: includes/views/admin-tab-general.php:58
+msgid "Status:"
+msgstr "الحالة:"
+
+#: includes/views/admin-reports.php:53
+msgid "Successful Orders"
+msgstr "الطلبات الناجحة"
+
+#: includes/views/admin-tab-content.php:76
+msgid "Suggested Amounts Text:"
+msgstr "نص المبالغ المقترحة:"
+
+#: includes/views/admin-tab-general.php:116
+msgid "Suggested Amounts:"
+msgstr "المبالغ المقترحة:"
+
+#: includes/views/admin-tab-design.php:63
+msgid "Suggested Buttons"
+msgstr "الأزرار المقترحة"
+
+#: includes/views/admin-tab-design.php:67
+msgid "Suggested Buttons Text"
+msgstr "نص الأزرار المقترحة"
+
+#: includes/views/admin-settings-page.php:64
+msgid "Suggested Options"
+msgstr "الخيارات المقترحة"
+
+#: includes/views/admin-tab-general.php:24
+msgid "Symbol:"
+msgstr "الرمز:"
+
+#: includes/views/admin-tab-design.php:68
+msgid "Text color inside the suggested amount buttons"
+msgstr "لون النص داخل أزرار المبالغ المقترحة"
+
+#: includes/views/admin-tab-content.php:76
+msgid "Text displayed above the suggested amount buttons"
+msgstr "النص الذي يُعرض أعلى أزرار المبالغ المقترحة"
+
+#: includes/views/admin-tab-content.php:89
+msgid "Text displayed before the maximum amount"
+msgstr "النص الذي يُعرض قبل الحد الأقصى للمبلغ"
+
+#: includes/views/admin-tab-content.php:88
+msgid "Text displayed before the minimum amount"
+msgstr "النص الذي يُعرض قبل الحد الأدنى للمبلغ"
+
+#: includes/views/admin-tab-content.php:74
+msgid "Text displayed on the payment button (you can use emojis)"
+msgstr "النص الذي يُعرض على زر الدفع (يمكنك استخدام الإيموجي)"
+
+#: includes/views/admin-tab-content.php:147
+msgid "Thank-You Message:"
+msgstr "رسالة الشكر:"
+
+#: includes/views/admin-tab-content.php:144
+msgid "Thank-You Title:"
+msgstr "عنوان الشكر:"
+
+#: includes/views/admin-tab-content.php:151
+msgid "The body text of the thank-you box."
+msgstr "نص متن صندوق الشكر."
+
+#: includes/views/admin-tab-content.php:144
+msgid "The heading of the thank-you box (you can use emojis)"
+msgstr "عنوان صندوق الشكر (يمكنك استخدام الإيموجي)"
+
+#: includes/views/admin-tab-help.php:89
+msgid ""
+"The tracking code is what ties related payments together. Give every "
+"installment of one purchase (or every payment of one campaign) the same "
+"code. Then, in the Reports page, search that code to see all related "
+"payments side by side, with their total and count."
+msgstr ""
+"رمز التتبّع هو ما يربط المدفوعات المرتبطة معًا. امنح كل قسط من عملية شراء "
+"واحدة (أو كل دفعة من حملة واحدة) الرمز نفسه. ثم، في صفحة التقارير، ابحث عن "
+"ذلك الرمز لرؤية كل المدفوعات المرتبطة جنبًا إلى جنب، مع إجماليها وعددها."
+
+#: includes/views/admin-tab-help.php:103
+msgid ""
+"There is no automatic recurring charge. Each installment is paid manually "
+"by the customer (most local gateways do not allow charging a card without "
+"the customer present). Send them the next installment link when it is due."
+msgstr ""
+"لا يوجد خصم دوري تلقائي. يدفع العميل كل قسط يدويًّا (معظم بوابات الدفع "
+"المحلية لا تسمح بخصم البطاقة دون حضور العميل). أرسل له رابط القسط التالي "
+"عند استحقاقه."
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:125
+msgid "These amounts will be displayed in your current currency (%s)."
+msgstr "ستُعرض هذه المبالغ بعملتك الحالية (%s)."
+
+#: includes/views/admin-tab-general.php:26
+msgid ""
+"These settings are read from WooCommerce. For changes, refer to "
+"WooCommerce settings."
+msgstr ""
+"تُقرأ هذه الإعدادات من WooCommerce. لإجراء تغييرات، راجع إعدادات "
+"WooCommerce."
+
+#: includes/views/admin-tab-general.php:80
+msgid "This name is read from the existing product in WooCommerce."
+msgstr "يُقرأ هذا الاسم من المنتج الموجود في WooCommerce."
+
+#: includes/views/admin-tab-help.php:25
+msgid ""
+"This plugin adds a form where visitors enter a custom amount and pay it "
+"through WooCommerce. It is ideal for two use cases:"
+msgstr ""
+"تضيف هذه الإضافة نموذجًا يُدخل فيه الزوّار مبلغًا مخصّصًا ويدفعونه عبر "
+"WooCommerce. وهي مثالية لحالتَي استخدام:"
+
+#: includes/views/admin-settings-page.php:83
+msgid "This plugin supports links containing amounts. Example:"
+msgstr "تدعم هذه الإضافة الروابط التي تحتوي على مبالغ. مثال:"
+
+#: includes/views/admin-tab-help.php:81
+msgid ""
+"Tip: to use the code parameter, no visible field is required - a code in "
+"the link is captured automatically. Turn on the \"Tracking Code\" field "
+"(in the Texts tab) only if you also want customers to type it themselves."
+msgstr ""
+"نصيحة: لاستخدام مُعامِل code لا حاجة لأي حقل ظاهر — يُلتقط الرمز الموجود "
+"في الرابط تلقائيًّا. فعّل حقل «رمز التتبّع» (في تبويب النصوص) فقط إذا أردت "
+"أن يكتبه العملاء بأنفسهم أيضًا."
+
+#: includes/views/admin-tab-content.php:72
+msgid "Title displayed at the top of the form (you can use emojis)"
+msgstr "العنوان الذي يُعرض أعلى النموذج (يمكنك استخدام الإيموجي)"
+
+#: includes/views/admin-settings-page.php:77
+msgid "To display the payment form on any page or post, use the shortcode below:"
+msgstr "لعرض نموذج الدفع في أي صفحة أو تدوينة، استخدم الشورت كود أدناه:"
+
+#: includes/views/admin-settings-page.php:102
+msgid ""
+"To use this feature, create a page or post with the name \"pay\" or any "
+"name you want, and place the shortcode in it."
+msgstr ""
+"لاستخدام هذه الميزة، أنشئ صفحة أو تدوينة باسم «pay» أو أي اسم تريده، وضع "
+"الشورت كود فيها."
+
+#: includes/views/admin-reports.php:93
+msgid "To:"
+msgstr "إلى:"
+
+#: includes/views/admin-reports.php:79
+msgid "Today"
+msgstr "اليوم"
+
+#: includes/class-donations-custom-payment-helpers.php:227
+msgid "Too many attempts. Please wait a minute and try again."
+msgstr "محاولات كثيرة جدًّا. يُرجى الانتظار دقيقة والمحاولة مرة أخرى."
+
+#: includes/views/admin-reports.php:59
+msgid "Total Sales"
+msgstr "إجمالي المبيعات"
+
+#: includes/class-donations-custom-payment-form.php:296
+#: includes/class-donations-custom-payment-form.php:332
+#: includes/class-donations-custom-payment-reports.php:429
+#: includes/views/admin-reports-table.php:59
+msgid "Tracking Code"
+msgstr "رمز التتبّع"
+
+#: includes/views/admin-tab-design.php:104
+#: includes/views/admin-tab-design.php:106
+msgid "Transparency:"
+msgstr "الشفافية:"
+
+#: includes/views/admin-reports.php:36
+msgid "Using HPOS tables (New)"
+msgstr "يستخدم جداول HPOS (جديد)"
+
+#: includes/views/admin-reports.php:38
+msgid "Using traditional WordPress tables"
+msgstr "يستخدم جداول WordPress التقليدية"
+
+#: includes/views/admin-reports-table.php:107
+msgid "View"
+msgstr "عرض"
+
+#: includes/views/admin-tab-help.php:53
+msgid "What it does"
+msgstr "ما الذي يفعله"
+
+#: includes/views/admin-tab-content.php:119
+msgid "Whether filling the payment purpose field is mandatory"
+msgstr "ما إذا كان ملء حقل سبب الدفع إلزاميًّا"
+
+#: includes/views/admin-tab-content.php:131
+msgid ""
+"Whether filling the tracking code field is mandatory (only applies when "
+"the field is shown)"
+msgstr "ما إذا كان ملء حقل رمز التتبّع إلزاميًّا (ينطبق فقط عند إظهار الحقل)"
+
+#: includes/views/admin-tab-content.php:108
+msgid "Whether to show description text in the form or not"
+msgstr "ما إذا كان نص الوصف يُعرض في النموذج أم لا"
+
+#: includes/views/admin-tab-content.php:87
+msgid ""
+"Whether to show minimum and maximum amount information below the input "
+"field"
+msgstr "ما إذا كانت معلومات الحد الأدنى والأقصى للمبلغ تُعرض أسفل الحقل"
+
+#: includes/views/admin-tab-content.php:143
+msgid "Whether to show the custom thank-you message after payment"
+msgstr "ما إذا كانت رسالة الشكر المخصّصة تُعرض بعد الدفع"
+
+#: includes/views/admin-tab-content.php:73
+msgid "Whether to show the form title or not"
+msgstr "ما إذا كان عنوان النموذج يُعرض أم لا"
+
+#: includes/views/admin-tab-content.php:75
+msgid "Whether to show the suggested amount buttons on the form"
+msgstr "ما إذا كانت أزرار المبالغ المقترحة تُعرض في النموذج"
+
+#: includes/views/admin-settings-page.php:92
+msgid ""
+"You can also pass an optional description that pre-fills the \"Payment "
+"For\" field:"
+msgstr "يمكنك أيضًا تمرير وصف اختياري يملأ حقل «الدفع مقابل» مسبقًا:"
+
+#: includes/views/admin-tab-help.php:46
+msgid ""
+"You can pre-fill the form through the link you send to customers. Three "
+"optional parameters are supported:"
+msgstr ""
+"يمكنك ملء النموذج مسبقًا عبر الرابط الذي ترسله إلى العملاء. يُدعم ثلاثة "
+"مُعامِلات اختيارية:"
+
+#: includes/class-donations-custom-payment-reports.php:395
+msgid "You do not have permission to export reports."
+msgstr "ليس لديك صلاحية لتصدير التقارير."
+
+#: includes/class-donations-custom-payment-reports.php:572
+msgid "You do not have permission to view reports."
+msgstr "ليس لديك صلاحية لعرض التقارير."
+
+#: includes/views/admin-tab-help.php:29
+msgid "a customer pays a purchase in several parts, one payment at a time."
+msgstr "يدفع العميل عملية شراء على عدة أجزاء، دفعة واحدة في كل مرة."
+
+#: includes/views/admin-tab-help.php:28
+msgid "supporters choose how much to give."
+msgstr "يختار الداعمون مقدار ما يقدّمونه."
+
+#: includes/views/admin-reports-table.php:145
+#: includes/views/admin-reports-table.php:148
+msgid "← Previous"
+msgstr "← السابق"
+
+#: includes/views/admin-settings-page.php:28
+msgid "⚙️ Custom Amount Settings"
+msgstr "⚙️ إعدادات المبلغ المخصّص"
+
+#: includes/views/admin-settings-page.php:110
+msgid "⚙️ General Settings"
+msgstr "⚙️ الإعدادات العامة"
+
+#: includes/views/admin-tab-help.php:99
+msgid "⚠️ Good to know (limitations)"
+msgstr "⚠️ من الجيد معرفته (قيود)"
+
+#: includes/views/admin-tab-general.php:113
+msgid "⚡ Suggested Amounts"
+msgstr "⚡ المبالغ المقترحة"
+
+#: includes/class-donations-custom-payment-helpers.php:332
+msgid "⚡ Suggested Amounts:"
+msgstr "⚡ المبالغ المقترحة:"
+
+#: includes/views/admin-tab-design.php:130
+msgid "✨ Text Colors"
+msgstr "✨ ألوان النص"
+
+#: includes/views/admin-settings-page.php:113
+msgid "❓ Guide"
+msgstr "❓ الدليل"
+
+#: includes/class-donations-custom-payment-helpers.php:324
+msgid "🎉 Thank you for your payment!"
+msgstr "🎉 شكرًا على دفعتك!"
+
+#: includes/views/admin-tab-content.php:139
+msgid "🎉 Thank-You Message"
+msgstr "🎉 رسالة الشكر"
+
+#: includes/views/admin-tab-design.php:119
+msgid "🎨 Background Colors"
+msgstr "🎨 ألوان الخلفية"
+
+#: includes/views/admin-settings-page.php:112
+msgid "🎨 Colors and Design"
+msgstr "🎨 الألوان والتصميم"
+
+#: includes/views/admin-tab-content.php:69
+msgid "🏷️ Titles & Button"
+msgstr "🏷️ العناوين والزر"
+
+#: includes/views/admin-tab-help.php:23
+msgid "💡 What this plugin does"
+msgstr "💡 ماذا تفعل هذه الإضافة"
+
+#: includes/class-donations-custom-payment-helpers.php:313
+msgid "💰 Amount (in Tomans)"
+msgstr "💰 المبلغ"
+
+#: includes/views/admin-tab-content.php:83
+msgid "💰 Amount Field"
+msgstr "💰 حقل المبلغ"
+
+#: includes/views/admin-tab-general.php:18
+msgid "💰 Amount Settings"
+msgstr "💰 إعدادات المبلغ"
+
+#: includes/views/admin-tab-general.php:21
+msgid "💱 Current Currency Information"
+msgstr "💱 معلومات العملة الحالية"
+
+#: includes/class-donations-custom-payment-helpers.php:307
+msgid "💳 Payment Form"
+msgstr "💳 نموذج الدفع"
+
+#: includes/views/admin-tab-content.php:96
+msgid "📄 Description"
+msgstr "📄 الوصف"
+
+#: includes/views/admin-reports.php:76
+msgid "📅 Time Filter:"
+msgstr "📅 فلتر الوقت:"
+
+#: includes/views/admin-tab-general.php:56
+msgid "📋 Current Product Information"
+msgstr "📋 معلومات المنتج الحالي"
+
+#: includes/views/admin-tab-content.php:115
+msgid "📝 \"Payment For\" Field"
+msgstr "📝 حقل «الدفع مقابل»"
+
+#: includes/views/admin-tab-help.php:35
+msgid "📝 Basic usage"
+msgstr "📝 الاستخدام الأساسي"
+
+#: includes/views/admin-settings-page.php:76
+msgid "📝 How to Use:"
+msgstr "📝 كيفية الاستخدام:"
+
+#: includes/class-donations-custom-payment-helpers.php:319
+msgid "📝 Payment For:"
+msgstr "📝 الدفع مقابل:"
+
+#: includes/views/admin-settings-page.php:111
+msgid "📝 Texts and Titles"
+msgstr "📝 النصوص والعناوين"
+
+#: includes/views/admin-reports.php:99
+msgid "🔍 Search:"
+msgstr "🔍 بحث:"
+
+#: includes/views/admin-tab-content.php:127
+msgid "🔖 \"Tracking Code\" Field"
+msgstr "🔖 حقل «رمز التتبّع»"
+
+#: includes/class-donations-custom-payment-helpers.php:322
+msgid "🔖 Tracking Code:"
+msgstr "🔖 رمز التتبّع:"
+
+#: includes/views/admin-tab-help.php:87
+msgid "🔖 Tracking code &amp; reports"
+msgstr "🔖 رمز التتبّع والتقارير"
+
+#: includes/views/admin-tab-help.php:44
+msgid "🔗 Smart payment links"
+msgstr "🔗 روابط الدفع الذكية"
+
+#: includes/views/admin-settings-page.php:81
+msgid "🔗 Support for links containing amounts"
+msgstr "🔗 دعم الروابط التي تحتوي على مبالغ"
+
+#: includes/views/admin-reports-table.php:117
+msgid "😔 No orders found"
+msgstr "😔 لم يتم العثور على طلبات"
+
+#: includes/class-donations-custom-payment-helpers.php:309
+msgid "🚀 Continue Payment"
+msgstr "🚀 متابعة الدفع"
+
+#: includes/views/admin-tab-general.php:53
+msgid "🛒 Product Settings"
+msgstr "🛒 إعدادات المنتج"
+

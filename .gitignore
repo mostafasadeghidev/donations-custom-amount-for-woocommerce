@@ -1,0 +1,24 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# Dependencies / build tools (if ever added)
+node_modules/
+vendor/
+
+# Build artifacts
+/release/
+/dist/
+*.zip
+
+# Logs & temp
+*.log
+*.tmp

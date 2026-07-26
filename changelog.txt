@@ -1,0 +1,222 @@
+= 7.7.3 =
+* COMPLIANCE: Cleared remaining Plugin Check notices - prefixed the template render helpers and annotated the scoped template variables in the view partials (locals in the view-loader method, not true globals). No behavior change
+
+= 7.7.2 =
+* COMPLIANCE: Plugin Check fixes - "Tested up to" bumped and readme short description rewritten in English
+* HARDENING: Explicit sanitization at point of access for reports date filter/range (behavior unchanged; values were already validated)
+* SAFER UNINSTALL: Deleting the plugin keeps the WooCommerce payment product, category and all orders; only the plugin's own options and caches are removed
+* HOUSEKEEPING: Aligned internal @version tags with the release
+
+= 7.7.1 =
+* IMPROVEMENT: Reports/CSV now discover orders from two sources (the per-order payment flag + the payment product), so a deleted product or changed SKU no longer empties the history. Identical output in normal operation; read-only, HPOS + legacy safe
+
+= 7.7.0 =
+* IMPROVEMENT: Frontend CSS/JS now load only on pages that show the form or thank-you message (via shortcode detection), not site-wide
+* IMPROVEMENT: Form RTL/LTR direction and font are scoped to the form container through CSS variables, so the plugin no longer affects the rest of the theme
+* FIX: Color/design controls fully driven by container CSS variables (removes an inline-style edge case on RTL admin languages)
+* ACCESSIBILITY: Settings tabs degrade gracefully without JavaScript (noscript fallback keeps every tab reachable) and no longer flash all tabs when JS is on
+* DEV: Added a PHPUnit test suite (validation, color conversion, error messages, report filtering/stats); test files excluded from the release package
+
+= 7.6.0 =
+* NEW: Added German, Spanish, French and Arabic translations (now 7 languages total)
+
+= 7.5.1 =
+* FIX: "Save Settings" button no longer shows on the read-only Guide tab
+
+= 7.5.0 =
+* REBRAND: Display name changed to "Donations & Custom Amount for WooCommerce"; dashboard menu now "Custom Amount". Display-name only - slug, text domain, SKU, settings, orders and tracking codes unchanged.
+
+= 7.4.1 =
+* IMPROVEMENT: Reports search now matches the payment amount too (both "34000" and "34,000")
+* IMPROVEMENT: Search box placeholder updated to reflect all searchable fields (name, email, order #, amount, code, "Payment For")
+
+= 7.4.0 =
+* NEW: Custom thank-you message on the order-received page (configurable title + message in the Texts tab, shown only for this form's payments, styled card matching the button color, off by default)
+
+= 7.3.1 =
+* CLEANUP: Removed the obsolete "leave empty to disable" hint under Suggested Amounts (a Show/Hide toggle now controls it)
+
+= 7.3.0 =
+* NEW: "Show Suggested Amounts" toggle to hide/show the suggested amount buttons directly (defaults to shown; existing forms unchanged)
+
+= 7.2.0 =
+* IMPROVEMENT: Reorganized the "Texts and Titles" tab into grouped sections with a responsive two-column grid
+
+= 7.1.1 =
+* FIX: Transparency slider gradient was reversed on RTL admin languages (5% looked like 95%); it now follows the slider direction
+* IMPROVEMENT: Saving settings keeps you on the current tab instead of jumping to the first tab
+
+= 7.1.0 =
+* IMPROVEMENT: Redesigned "Colors and Design" tab - responsive grid of compact color cards instead of a long list
+* IMPROVEMENT: Cleaner per-color control: rounded picker, modern transparency slider with live percentage, checkerboard preview swatch
+* IMPROVEMENT: Color controls render server-side with minimal JS - no more load delay
+
+= 7.0.0 =
+* NEW: Tracking code to group related installment/campaign payments; searchable in reports with total and count
+* NEW: Smart links support a "code" parameter (/pay/?amount=34000&code=MOB-AHM); captured even when the field is hidden; old links unchanged
+* NEW: "Custom Payment" column in the WooCommerce Orders list (HPOS + legacy) showing the tracking code
+* NEW: Tracking code shown in reports table, CSV export, cart/checkout, admin order screen and emails
+* NEW: Optional visible "Tracking Code" form field (with optional required mode)
+* NEW: "Guide" tab in settings covering usage, smart links and plugin limitations
+* NOTE: Fully backward compatible
+
+= 6.9.0 =
+* SECURITY: Anti-spam protection on the payment form - honeypot, signed time-trap (3s minimum, filterable) and per-IP rate limiting (15/minute, filterable); all invisible to real users
+
+= 6.8.1 =
+* FIX: Reports JavaScript (custom date range toggle + live search) was blocked by an early return meant for the settings page tabs; both features now work on the standalone reports page
+
+= 6.8.0 =
+* NEW: Custom date range filter in reports (from/to date pickers)
+* NEW: Live search in reports - results update as you type via secured AJAX; filter changes refresh instantly
+* IMPROVEMENT: CSV export and pagination respect the custom date range
+* REFACTOR: Orders table + pagination extracted to a shared partial for page and AJAX rendering
+
+= 6.7.0 =
+* NEW: Optional "Payment For" field - saved on the order, shown in cart/checkout/emails/reports, optionally required
+* NEW: CSV export of filtered reports (UTF-8 BOM for Excel, nonce + capability protected, formula-injection safe)
+* NEW: Smart payment links: /pay/?amount=55000&desc=... pre-fills amount and purpose; legacy /pay/?55000 still works
+* NEW: Kurdish (Sorani, ckb) translation
+* IMPROVEMENT: Report search matches the "Payment For" text; reports table gains a "Payment For" column
+
+= 6.6.0 =
+* NEW: Dedicated top-level "Custom Payment" menu with two submenus: Settings and Reports
+* NEW: Reports moved to their own standalone admin page
+* IMPROVEMENT: "Reports" quick-access button next to the settings page title
+* IMPROVEMENT: Action links and report filter/pagination URLs updated to the new menu locations
+
+= 6.5.0 =
+* HPOS: Reports fully rewritten to be storage-agnostic via the WooCommerce CRUD API - one code path for both HPOS and legacy post storage
+* HPOS: Customer first/last name now displays correctly in reports when HPOS is enabled
+* HPOS: Order edit links always point to the correct screen via WC_Order::get_edit_order_url()
+* PERFORMANCE: Reports cached in a transient (5 minutes), invalidated automatically on order changes
+* PERFORMANCE: Removed ~900 lines of duplicated raw SQL
+* REFACTOR: All settings consolidated into a single array option with a central sanitization schema; legacy options migrate automatically
+* REFACTOR: All markup moved to template files under includes/views/
+* REFACTOR: Admin inline styles replaced with CSS classes
+* IMPROVEMENT: Frontend validation errors display inline below the amount field instead of alert() popups
+* IMPROVEMENT: Order-status labels come from wc_get_order_status_name() (custom statuses and WooCommerce translations supported)
+* IMPROVEMENT: Trashed and draft orders excluded from reports
+* IMPROVEMENT: "No Image" placeholder is now translatable
+
+= 6.4.0 =
+* FIX: Bundled translations in /languages now load correctly via load_plugin_textdomain() on the init hook (WordPress 6.7+ standard)
+* FIX: Reports tab no longer jumps back to the General tab after applying filters or paginating
+* FIX: Shortcode output no longer echoes error messages outside the returned content
+* FIX: Order "View" link in reports now opens the correct HPOS order edit screen when HPOS is enabled
+* FIX: Removed wpdb::prepare() calls without placeholders that triggered PHP notices in debug mode
+* FIX: Corrected product meta saving (set_meta_data was silently failing; now uses update_meta_data)
+* SECURITY: Error messages are passed as whitelisted error codes instead of raw text in redirect URLs
+* SECURITY: All redirects now use wp_safe_redirect() with a safe fallback when no referer exists
+* SECURITY: Select field values are validated against a whitelist before saving
+* IMPROVEMENT: Preset amounts normalized to clean comma-separated integers on save
+* IMPROVEMENT: Unified payment product creation into a single shared helper
+* IMPROVEMENT: Settings saved notice uses the standard admin_notices hook and is dismissible
+* IMPROVEMENT: Asset versions include file modification time for automatic cache busting
+* IMPROVEMENT: Preset amount buttons are keyboard accessible with proper button roles
+* IMPROVEMENT: Amount field uses inputmode="numeric" and valid HTML data attributes
+* I18N: Reports pagination summary is now translatable
+* CLEANUP: Removed unused AJAX nonce, dead success-message code, and unnecessary cache/rewrite flushes
+
+= 6.3.0 =
+* VERSION: Updated to version 6.3.0 for enhanced WordPress.org compliance
+* COMPLIANCE: Fixed Contributors field to use correct WordPress.org username (mostafasadeghi020)
+* COMPLIANCE: Replaced all direct script/style tags with proper wp_enqueue_script() and wp_enqueue_style() functions
+* COMPLIANCE: Added comprehensive nonce verification for all input handling and form submissions
+* COMPLIANCE: Updated all generic function/class prefixes to unique identifiers (4+ characters)
+* COMPLIANCE: Changed shortcode from [custom_payment_form] to [donations_custom_payment_form] for uniqueness
+* SECURITY: Improved WooCommerce dependency check using class_exists() instead of in_array()
+* SECURITY: Enhanced output escaping for all number_format() outputs
+* SECURITY: Added proper nonce verification for reports filtering system
+* SECURITY: Enhanced SQL injection protection with $wpdb->esc_like() for all search queries
+* SECURITY: Added XSS protection in JavaScript files by removing unsafe innerHTML usage
+* SECURITY: Added comprehensive input validation and sanitization in all database methods
+* SECURITY: Enhanced alpha value validation with range limiting (0-1)
+* SECURITY: Added current_user_can('manage_options') to settings save method
+* CODE QUALITY: Updated all JavaScript localization handles to use unique prefixes
+* CODE QUALITY: Improved inline CSS handling using wp_add_inline_style() instead of direct echo
+* CODE QUALITY: Enhanced WordPress Coding Standards compliance (spacing, formatting)
+* CODE QUALITY: Added helper class existence checks before usage
+* CODE QUALITY: Improved error handling with proper function existence checks
+* CODE QUALITY: Enhanced WooCommerce integration with modern WC() instead of global $woocommerce
+* CODE QUALITY: Fixed invalid CSS property in admin styles (rows to min-height)
+* CODE QUALITY: Added translation support for category names and default values
+* COMPATIBILITY: Enhanced multisite compatibility for WooCommerce detection
+* COMPATIBILITY: Full compliance with latest WordPress.org Plugin Directory guidelines
+* TRANSLATION: Updated all translation files with new shortcode references
+* MAINTENANCE: Updated copyright year to 2025
+* MAINTENANCE: Comprehensive code review and optimization completed
+
+= 6.2.2 =
+* Enhanced security documentation and code review compliance
+* Comprehensive WordPress.org repository standards implementation
+* Detailed security measures documentation for plugin review team
+* Complete wp_enqueue_scripts and wp_enqueue_style implementation verification
+* Comprehensive nonce verification and user permission validation
+* Enhanced input sanitization and data validation throughout the plugin
+* Full compliance with WordPress Plugin Directory security requirements
+* SECURITY FIX: Added proper esc_html() escaping for number_format() outputs in reports
+* SECURITY: Enhanced output escaping validation across all template files
+* SECURITY: Verified all database queries use proper $wpdb->prepare() and $wpdb->esc_like()
+* SECURITY: Confirmed no unsafe AJAX handlers or direct database access
+* SECURITY: Validated proper current_user_can() usage in uninstall.php
+* SECURITY: Enhanced wp_kses_post() usage for safe HTML content rendering
+* CODE QUALITY: Updated all file version numbers to maintain consistency
+* CODE QUALITY: Comprehensive security audit completed for WordPress.org compliance
+
+= 6.2.1 =
+* Code optimization for WordPress.org repository release
+* Fixed all WordPress coding standards issues
+* Updated plugin prefix from 'cpf' to 'donations_custom_payment_'
+* Enhanced security with proper nonce verification
+* Improved data sanitization and validation
+* Updated all file names and class names for better compatibility
+* SECURITY: Implemented proper wp_enqueue_scripts and wp_enqueue_style usage in class-donations-custom-payment-assets.php
+* SECURITY: Added comprehensive nonce verification for all forms (admin settings and payment form)
+* SECURITY: Enhanced user permission checks with 'manage_options' capability verification
+* SECURITY: Improved input sanitization using sanitize_text_field, sanitize_textarea_field, and sanitize_hex_color
+* SECURITY: Added proper wp_verify_nonce validation in both admin and frontend forms
+
+= 6.2.0 =
+* Improved translation system
+* Enhanced code comments
+* Improved reporting calculations
+
+= 6.1.0 =
+* Enhanced translation system with improved language support
+* Added Settings link on WordPress plugins page for easy access
+* Implemented search and filter functionality in reports section
+* Improved admin panel accessibility and user experience
+* Enhanced product management capabilities
+
+= 5.0.1 =
+* Enhanced virtual product editing capabilities
+* Added product category management
+* Implemented product image upload functionality
+* Improved product customization options
+
+= 4.0.1 =
+* Added comprehensive payment reporting system
+* Enhanced translation support and localization
+* Implemented High-Performance Order Storage (HPOS) compatibility
+* Fixed styling issues and improved visual consistency
+* Added support for amount-containing links
+* Implemented comprehensive guide for amount link usage
+
+= 3.0.0 =
+* Added active WooCommerce currency selection
+* Implemented form text and title editing capabilities
+* Added form style and button customization options
+* Enhanced translation system and localization
+
+= 2.2.0 =
+* Added preset amount suggestions for quick selection
+* Enhanced admin panel styling and visual appeal
+* Implemented comprehensive usage guide and documentation
+* Improved user interface and experience
+
+= 1.0.1 =
+* Implemented amount input form with WooCommerce payment integration
+* Added admin panel for minimum and maximum price configuration
+* Created custom product management system
+* Established core payment form functionality

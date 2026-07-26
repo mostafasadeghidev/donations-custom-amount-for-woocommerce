@@ -1,0 +1,1127 @@
+# Persian translation for Donations & Custom Payment
+# Copyright (C) 2026 Mostafa Sadeghi
+# This file is distributed under the same license as the Donations & Custom Payment package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Donations & Custom Payment 7.7.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/donations-custom-payment\n"
+"POT-Creation-Date: 2026-07-25 12:00+0000\n"
+"PO-Revision-Date: 2026-07-25 12:00+0000\n"
+"Last-Translator: Mostafa Sadeghi\n"
+"Language-Team: Persian\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: build_i18n.py\n"
+
+#. Plugin Name of the plugin
+#: donations-custom-payment.php
+msgid "Donations & Custom Amount for WooCommerce"
+msgstr "کمک‌های مالی و مبلغ دلخواه برای ووکامرس"
+
+#. Description of the plugin
+#: donations-custom-payment.php
+msgid ""
+"Let visitors pay a custom amount through WooCommerce - perfect for "
+"donations, fundraising, pay-what-you-want, and installment payments. "
+"Includes a flexible payment form, smart pre-filled links, tracking codes, "
+"and a full reporting system. Use shortcode "
+"[donations_custom_payment_form]."
+msgstr ""
+"به بازدیدکنندگان اجازه دهید مبلغی دلخواه از طریق ووکامرس بپردازند - عالی "
+"برای کمک‌های مالی، جمع‌آوری کمک، پرداخت به دلخواه و پرداخت‌های قسطی. شامل "
+"یک فرم پرداخت انعطاف‌پذیر، لینک‌های هوشمند از پیش پرشده، کدهای پیگیری و یک "
+"سیستم گزارش‌گیری کامل. از شورت‌کد [donations_custom_payment_form] استفاده "
+"کنید."
+
+#: includes/views/admin-tab-content.php:120
+msgid "\"Payment For\" Field Label:"
+msgstr "برچسب فیلد «بابت پرداخت»:"
+
+#: includes/views/admin-tab-content.php:132
+msgid "\"Tracking Code\" Field Label:"
+msgstr "برچسب فیلد «کد پیگیری»:"
+
+#: includes/views/admin-tab-content.php:140
+msgid ""
+"A message shown to the customer on the \"order received\" page after a "
+"successful payment (only for payments made through this form). Word it to "
+"match your use case - e.g. a warm note for donations, or a confirmation "
+"for installment payments."
+msgstr ""
+"پیامی که بعد از پرداخت موفق در صفحه «سفارش دریافت شد» به مشتری نمایش داده "
+"می‌شود (فقط برای پرداخت‌هایی که از طریق این فرم انجام شده‌اند). متن آن را "
+"متناسب با کاربردتان بنویسید - مثلاً یک یادداشت گرم برای کمک‌های مالی، یا "
+"یک تأیید برای پرداخت‌های قسطی."
+
+#: includes/views/admin-tab-content.php:130
+msgid ""
+"A short code (e.g. an installment contract or a donation campaign) used to "
+"group related payments in reports. It can be pre-filled from a link with "
+"?code=... even while this field is hidden."
+msgstr ""
+"یک کد کوتاه (مثلاً یک قرارداد قسطی یا یک کمپین کمک مالی) که برای گروه‌بندی "
+"پرداخت‌های مرتبط در گزارش‌ها به کار می‌رود. حتی وقتی این فیلد مخفی است، "
+"می‌توان آن را از طریق لینکی با ?code=... از قبل پر کرد."
+
+#: includes/views/admin-reports-table.php:66
+msgid "Actions"
+msgstr "عملیات"
+
+#: includes/views/admin-tab-content.php:101
+msgid "Additional description displayed below the amount field..."
+msgstr "توضیحات اضافی نمایش داده شده زیر فیلد مبلغ..."
+
+#: includes/views/admin-reports.php:47
+msgid "All Orders"
+msgstr "کل سفارش‌ها"
+
+#: includes/views/admin-reports.php:78
+msgid "All Times"
+msgstr "همه زمان‌ها"
+
+#: includes/class-donations-custom-payment-reports.php:427
+#: includes/views/admin-reports-table.php:57
+msgid "Amount"
+msgstr "مبلغ"
+
+#: includes/views/admin-tab-design.php:32
+msgid "Amount Field"
+msgstr "فیلد مبلغ"
+
+#: includes/views/admin-tab-design.php:47
+msgid "Amount Field Label"
+msgstr "برچسب فیلد مبلغ"
+
+#: includes/views/admin-tab-content.php:86
+msgid "Amount Field Label:"
+msgstr "برچسب فیلد مبلغ:"
+
+#: includes/views/admin-tab-design.php:71
+msgid "Amount Info Text"
+msgstr "متن اطلاعات مبلغ"
+
+#: includes/views/admin-tab-design.php:51
+msgid "Amount Input Text"
+msgstr "متن ورودی مبلغ"
+
+#: includes/class-donations-custom-payment-helpers.php:231
+msgid "An error occurred. Please try again."
+msgstr "خطایی رخ داد. لطفاً دوباره تلاش کنید."
+
+#: includes/views/admin-tab-content.php:118
+msgid ""
+"An optional text field where the payer writes what the payment is for "
+"(e.g. installment number or donation intent). It is saved on the order and "
+"shown in reports."
+msgstr ""
+"یک فیلد متنی اختیاری که پرداخت‌کننده در آن می‌نویسد پرداخت بابت چیست "
+"(مثلاً شماره قسط یا نیت کمک). روی سفارش ذخیره و در گزارش‌ها نمایش داده "
+"می‌شود."
+
+#: includes/views/admin-reports.php:106
+msgid "Apply Filter"
+msgstr "اعمال فیلتر"
+
+#: includes/views/admin-reports.php:65
+msgid "Average Sales"
+msgstr "میانگین فروش موفق"
+
+#: includes/views/admin-tab-design.php:33
+msgid "Background color for the amount input field"
+msgstr "رنگ پس‌زمینه فیلد ورودی مبلغ"
+
+#: includes/views/admin-tab-design.php:25
+msgid "Background color for the entire form"
+msgstr "رنگ پس‌زمینه کل فرم"
+
+#: includes/views/admin-tab-design.php:29
+msgid "Background color for the payment button"
+msgstr "رنگ پس‌زمینه دکمه پرداخت"
+
+#: includes/views/admin-tab-design.php:37
+msgid "Background color of the description box"
+msgstr "رنگ پس‌زمینه جعبه توضیحات"
+
+#: includes/views/admin-tab-design.php:64
+msgid "Background color of the suggested amount buttons"
+msgstr "رنگ پس‌زمینه دکمه‌های مبلغ پیشنهادی"
+
+#: includes/views/admin-reports.php:111
+msgid "Clear Filter"
+msgstr "پاک کردن فیلتر"
+
+#: includes/views/admin-tab-design.php:48
+msgid "Color of the amount input field label text"
+msgstr "رنگ متن برچسب فیلد ورودی مبلغ"
+
+#: includes/views/admin-tab-design.php:44
+msgid "Color of the main form title text"
+msgstr "رنگ متن عنوان اصلی فرم"
+
+#: includes/views/admin-tab-design.php:60
+msgid "Color of the text inside the description box"
+msgstr "رنگ متن داخل جعبه توضیحات"
+
+#: includes/views/admin-tab-design.php:56
+msgid "Color of the text on the payment button"
+msgstr "رنگ متن روی دکمه پرداخت"
+
+#: includes/views/admin-tab-design.php:72
+msgid "Color of the text showing minimum and maximum amount"
+msgstr "رنگ متنی که حداقل و حداکثر مبلغ را نشان می‌دهد"
+
+#: includes/views/admin-tab-design.php:52
+msgid "Color of the text that user enters in the amount field"
+msgstr "رنگ متنی که کاربر در فیلد مبلغ وارد می‌کند"
+
+#: includes/class-donations-custom-payment-admin.php:443
+msgid "Configure"
+msgstr "پیکربندی"
+
+#: includes/views/admin-tab-help.php:37
+msgid ""
+"Create a page (for example named \"pay\"), and place this shortcode inside "
+"it:"
+msgstr "یک برگه (مثلاً با نام «pay») بسازید و این شورت‌کد را در آن قرار دهید:"
+
+#: includes/class-donations-custom-payment-reports.php:428
+msgid "Currency"
+msgstr "ارز"
+
+#: includes/views/admin-tab-general.php:23
+msgid "Currency:"
+msgstr "ارز:"
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:70
+msgid "Current Currency: %s"
+msgstr "ارز فعلی: %s"
+
+#: includes/class-donations-custom-payment-admin.php:155
+msgid "Custom Amount"
+msgstr "مبلغ دلخواه"
+
+#: includes/class-donations-custom-payment-admin.php:154
+#: includes/class-donations-custom-payment-admin.php:165
+msgid "Custom Amount Settings"
+msgstr "تنظیمات مبلغ دلخواه"
+
+#: includes/class-donations-custom-payment-admin.php:79
+#: includes/class-donations-custom-payment-admin.php:86
+#: includes/class-donations-custom-payment-admin.php:134
+#: includes/class-donations-custom-payment-helpers.php:305
+msgid "Custom Payment"
+msgstr "پرداخت سفارشی"
+
+#: includes/class-donations-custom-payment-admin.php:424
+msgid "Custom Payment Fee"
+msgstr "هزینه پرداخت سفارشی"
+
+#: includes/views/admin-reports.php:83
+msgid "Custom Range"
+msgstr "بازه دلخواه"
+
+#: includes/class-donations-custom-payment-reports.php:425
+#: includes/views/admin-reports-table.php:55
+msgid "Customer Name"
+msgstr "نام مشتری"
+
+#: includes/class-donations-custom-payment-reports.php:431
+#: includes/views/admin-reports-table.php:64
+msgid "Date"
+msgstr "تاریخ"
+
+#: includes/views/admin-tab-design.php:36
+msgid "Description Box"
+msgstr "کادر توضیحات"
+
+#: includes/views/admin-tab-design.php:59
+msgid "Description Text"
+msgstr "متن توضیحات"
+
+#: includes/views/admin-tab-content.php:99
+msgid "Description Text:"
+msgstr "متن توضیحات:"
+
+#: includes/views/admin-tab-content.php:103
+msgid ""
+"Description text displayed below the amount field. You can write useful "
+"information, guidance, or necessary warnings here."
+msgstr ""
+"متن توضیحات نمایش داده شده زیر فیلد مبلغ. می‌توانید اطلاعات مفید، راهنمایی "
+"یا هشدارهای لازم را اینجا بنویسید."
+
+#: includes/class-donations-custom-payment-core.php:174
+msgid ""
+"Donations & Custom Payment requires WooCommerce to be installed and "
+"activated."
+msgstr "پلاگین پرداخت سفارشی و اهدا نیاز به نصب و فعال‌سازی ووکامرس دارد."
+
+#: includes/views/admin-tab-help.php:28
+msgid "Donations / fundraising:"
+msgstr "کمک مالی / جمع‌آوری کمک:"
+
+#: includes/views/admin-tab-help.php:104
+msgid ""
+"Each installment becomes its own separate order, linked to the others only "
+"by the shared tracking code."
+msgstr "هر قسط یک سفارش جداگانه می‌شود که تنها با کد پیگیری مشترک به بقیه وصل است."
+
+#: includes/class-donations-custom-payment-reports.php:426
+#: includes/views/admin-reports-table.php:56
+msgid "Email"
+msgstr "ایمیل"
+
+#: includes/class-donations-custom-payment-helpers.php:229
+msgid "Error adding to cart. Please try again."
+msgstr "خطا در افزودن به سبد خرید. لطفاً دوباره تلاش کنید."
+
+#: includes/views/admin-tab-help.php:76
+msgid "Example - donation campaign"
+msgstr "مثال - کمپین کمک مالی"
+
+#: includes/views/admin-tab-help.php:72
+msgid "Example - installment payment"
+msgstr "مثال - پرداخت قسطی"
+
+#. translators: %s is the minimum amount example
+#: includes/views/form-front.php:70
+msgid "Example: %s"
+msgstr "مثال: %s"
+
+#: includes/views/form-front.php:117
+msgid "Example: MOB-AHM"
+msgstr "مثال: MOB-AHM"
+
+#: includes/views/form-front.php:101
+msgid "Example: Second installment"
+msgstr "مثال: قسط دوم"
+
+#: includes/views/admin-tab-content.php:149
+msgid ""
+"Example: Thank you for your generous support! Your payment has been "
+"received."
+msgstr "مثال: از حمایت سخاوتمندانه شما سپاسگزاریم! پرداخت شما دریافت شد."
+
+#: includes/views/admin-reports.php:117
+msgid "Export CSV"
+msgstr "خروجی CSV"
+
+#: includes/views/admin-tab-design.php:24
+msgid "Form Background"
+msgstr "پس‌زمینه فرم"
+
+#: includes/views/admin-tab-design.php:43
+msgid "Form Title"
+msgstr "عنوان فرم"
+
+#: includes/views/admin-tab-content.php:72
+msgid "Form Title:"
+msgstr "عنوان فرم:"
+
+#: includes/views/admin-reports.php:89
+msgid "From:"
+msgstr "از تاریخ:"
+
+#: includes/views/admin-tab-content.php:62
+#: includes/views/admin-tab-content.php:63
+msgid "Hide"
+msgstr "مخفی کنید"
+
+#: includes/views/admin-settings-page.php:89
+msgid ""
+"In this example, the amount 55000 is automatically placed in the amount "
+"field."
+msgstr "در این مثال، مبلغ 55000 به صورت خودکار در فیلد مبلغ قرار می‌گیرد."
+
+#: includes/views/admin-tab-help.php:29
+msgid "Installment payments:"
+msgstr "پرداخت‌های قسطی:"
+
+#: includes/views/admin-tab-help.php:102
+msgid ""
+"Installments are tracked by code, not counted automatically. The plugin "
+"groups payments that share a code, but it does not calculate \"how many "
+"installments remain\" for you - you read that from the grouped list."
+msgstr ""
+"اقساط با کد پیگیری می‌شوند، نه به‌صورت خودکار شمرده می‌شوند. افزونه "
+"پرداخت‌هایی که یک کد مشترک دارند را گروه می‌کند، ولی «چند قسط باقی مانده» "
+"را برایتان محاسبه نمی‌کند - آن را از روی لیست گروه‌شده می‌خوانید."
+
+#: includes/views/admin-tab-content.php:120
+msgid "Label displayed above the payment purpose field (you can use emojis)"
+msgstr ""
+"برچسبی که بالای فیلد بابت پرداخت نمایش داده می‌شود (می‌توانید از ایموجی "
+"استفاده کنید)"
+
+#: includes/views/admin-tab-content.php:132
+msgid "Label displayed above the tracking code field (you can use emojis)"
+msgstr ""
+"برچسبی که بالای فیلد کد پیگیری نمایش داده می‌شود (می‌توانید از ایموجی "
+"استفاده کنید)"
+
+#: includes/views/admin-tab-content.php:86
+msgid "Label for the amount input field (you can use emojis)"
+msgstr "برچسب فیلد ورودی مبلغ (می‌توانید از ایموجی استفاده کنید)"
+
+#: includes/views/admin-reports.php:81
+msgid "Last Month"
+msgstr "ماه گذشته"
+
+#: includes/views/admin-tab-general.php:67
+msgid "Last Updated:"
+msgstr "آخرین به‌روزرسانی:"
+
+#: includes/views/admin-reports.php:80
+msgid "Last Week"
+msgstr "هفته گذشته"
+
+#: includes/views/admin-reports.php:82
+msgid "Last Year"
+msgstr "سال گذشته"
+
+#: includes/views/admin-tab-help.php:77
+msgid "Leave the amount out so supporters choose it, and use a campaign code:"
+msgstr "مبلغ را نگذارید تا حامیان خودشان انتخاب کنند، و یک کد کمپین به کار ببرید:"
+
+#: includes/views/admin-tab-general.php:25
+msgid "Left"
+msgstr "چپ"
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:60
+msgid "Maximum Amount (%s)"
+msgstr "حداکثر مبلغ (%s)"
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:43
+msgid "Maximum Amount (%s):"
+msgstr "حداکثر مبلغ (%s):"
+
+#: includes/views/admin-tab-content.php:89
+msgid "Maximum Text:"
+msgstr "متن حداکثر:"
+
+#: includes/views/admin-tab-general.php:47
+msgid "Maximum payment amount by users"
+msgstr "حداکثر مبلغ قابل پرداخت توسط کاربران"
+
+#. translators: %s is the maximum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:219
+msgid "Maximum payment amount is %s."
+msgstr "حداکثر مبلغ قابل پرداخت %s است."
+
+#: includes/class-donations-custom-payment-helpers.php:338
+msgid "Maximum:"
+msgstr "حداکثر:"
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:54
+msgid "Minimum Amount (%s)"
+msgstr "حداقل مبلغ (%s)"
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:33
+msgid "Minimum Amount (%s):"
+msgstr "حداقل مبلغ (%s):"
+
+#: includes/views/admin-tab-content.php:88
+msgid "Minimum Text:"
+msgstr "متن حداقل:"
+
+#: includes/views/admin-tab-general.php:37
+msgid "Minimum payment amount by users"
+msgstr "حداقل مبلغ قابل پرداخت توسط کاربران"
+
+#. translators: %s is the minimum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:215
+msgid "Minimum payment amount is %s."
+msgstr "حداقل مبلغ قابل پرداخت %s است."
+
+#: includes/class-donations-custom-payment-helpers.php:337
+msgid "Minimum:"
+msgstr "حداقل:"
+
+#: includes/views/admin-tab-general.php:78
+msgid "Name displayed in cart and invoice"
+msgstr "نام نمایش داده شده در سبد خرید و فاکتور"
+
+#: includes/views/admin-reports.php:102
+msgid "Name, email, order #, amount, code or \"Payment For\"..."
+msgstr "نام، ایمیل، شماره سفارش، مبلغ، کد یا «بابت پرداخت»..."
+
+#: includes/views/admin-reports-table.php:182
+#: includes/views/admin-reports-table.php:185
+msgid "Next →"
+msgstr "بعدی →"
+
+#: includes/class-donations-custom-payment-assets.php:187
+#: includes/views/admin-tab-general.php:100
+msgid "No Image"
+msgstr "بدون تصویر"
+
+#: includes/views/admin-reports-table.php:118
+msgid ""
+"No orders have been registered in the selected time range or with the "
+"searched keyword."
+msgstr "در بازه زمانی انتخاب شده یا با کلیدواژه جستجو شده، سفارشی ثبت نشده است."
+
+#: includes/views/admin-settings-page.php:101
+msgid "Note:"
+msgstr "نکته:"
+
+#: includes/views/admin-settings-page.php:98
+msgid ""
+"Note: the \"Payment For\" field must be enabled in the settings for the "
+"description to be filled in."
+msgstr "توجه: برای پر شدن توضیح، فیلد «بابت پرداخت» باید در تنظیمات فعال باشد."
+
+#: includes/views/admin-tab-content.php:64
+msgid "Optional"
+msgstr "اختیاری"
+
+#: includes/class-donations-custom-payment-reports.php:424
+#: includes/views/admin-reports-table.php:54
+msgid "Order Number"
+msgstr "شماره سفارش"
+
+#: includes/views/admin-tab-help.php:92
+msgid ""
+"Orders created through this plugin are also marked in the WooCommerce "
+"Orders list (the \"Custom Payment\" column shows the code), so you can "
+"spot them at a glance."
+msgstr ""
+"سفارش‌های ساخته‌شده از طریق این افزونه در لیست سفارش‌های ووکامرس هم "
+"علامت‌گذاری می‌شوند (ستون «پرداخت سفارشی» کد را نشان می‌دهد)، تا با یک "
+"نگاه تشخیصشان دهید."
+
+#: includes/views/admin-tab-help.php:52
+msgid "Parameter"
+msgstr "پارامتر"
+
+#: includes/views/admin-tab-design.php:28
+msgid "Payment Button"
+msgstr "دکمه پرداخت"
+
+#: includes/views/admin-tab-design.php:55
+msgid "Payment Button Text"
+msgstr "متن دکمه پرداخت"
+
+#: includes/views/admin-tab-content.php:74
+msgid "Payment Button Text:"
+msgstr "متن دکمه پرداخت:"
+
+#: includes/class-donations-custom-payment-form.php:289
+#: includes/class-donations-custom-payment-form.php:327
+#: includes/class-donations-custom-payment-reports.php:430
+#: includes/views/admin-reports-table.php:62
+msgid "Payment For"
+msgstr "بابت پرداخت"
+
+#: includes/views/admin-tab-help.php:101
+msgid ""
+"Payments are collected under a single virtual product (\"Custom "
+"Payment\"). They are not linked to your real store products, so product "
+"stock is not reduced and the amount does not appear under a specific "
+"product in WooCommerce sales reports."
+msgstr ""
+"پرداخت‌ها زیر یک محصول مجازی واحد («پرداخت سفارشی») جمع می‌شوند. آن‌ها به "
+"محصولات واقعی فروشگاه شما وصل نیستند، پس موجودی محصول کم نمی‌شود و مبلغ در "
+"گزارش‌های فروش ووکامرس زیر یک محصول مشخص نمایش داده نمی‌شود."
+
+#. translators: %1$s is minimum amount, %2$s is maximum amount, %3$s is currency name
+#: includes/class-donations-custom-payment-assets.php:83
+msgid "Please enter a valid amount between %1$s and %2$s %3$s."
+msgstr "لطفاً مبلغ معتبری بین %1$s تا %2$s %3$s وارد کنید."
+
+#: includes/class-donations-custom-payment-helpers.php:211
+msgid "Please enter an amount."
+msgstr "لطفاً مبلغ را وارد کنید."
+
+#. translators: %s is the maximum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:221
+msgid "Please fill in the payment purpose field."
+msgstr "لطفاً فیلد بابت پرداخت را پر کنید."
+
+#: includes/class-donations-custom-payment-helpers.php:223
+msgid "Please fill in the tracking code field."
+msgstr "لطفاً فیلد کد پیگیری را پر کنید."
+
+#: includes/class-donations-custom-payment-form.php:189
+msgid "Please install and activate WooCommerce plugin first."
+msgstr "لطفاً ابتدا افزونه ووکامرس را نصب و فعال کنید."
+
+#: includes/class-donations-custom-payment-helpers.php:225
+msgid "Please wait a moment and try again."
+msgstr "لطفاً چند لحظه صبر کنید و دوباره تلاش کنید."
+
+#: includes/class-donations-custom-payment-admin.php:287
+#: includes/class-donations-custom-payment-form.php:116
+msgid "Plugin error: Helper class not found."
+msgstr "خطای افزونه: کلاس کمکی یافت نشد."
+
+#: includes/views/admin-tab-general.php:25
+msgid "Position:"
+msgstr "موقعیت:"
+
+#: includes/views/admin-tab-help.php:67
+msgid "Pre-fills the \"Payment For\" field."
+msgstr "فیلد «بابت پرداخت» را از قبل پر می‌کند."
+
+#: includes/views/admin-tab-help.php:59
+msgid "Pre-fills the amount field."
+msgstr "فیلد مبلغ را از قبل پر می‌کند."
+
+#: includes/views/admin-tab-help.php:63
+msgid "Pre-fills the tracking code (installment contract or campaign)."
+msgstr "کد پیگیری (قرارداد قسطی یا کمپین) را از قبل پر می‌کند."
+
+#: includes/views/admin-tab-content.php:104
+#: includes/views/admin-tab-content.php:152
+msgid "Press Enter for new line. Simple HTML is supported."
+msgstr "برای خط جدید Enter بزنید. HTML ساده پشتیبانی می‌شود."
+
+#: includes/views/admin-tab-general.php:93
+msgid "Product Image:"
+msgstr "تصویر محصول:"
+
+#: includes/views/admin-tab-general.php:73
+msgid "Product Name:"
+msgstr "نام محصول:"
+
+#: includes/views/admin-tab-general.php:62
+msgid "Product does not exist"
+msgstr "محصول وجود ندارد"
+
+#: includes/views/admin-tab-general.php:60
+msgid "Product exists"
+msgstr "محصول وجود دارد"
+
+#: includes/views/admin-tab-general.php:106
+msgid "Product image displayed in cart and invoice"
+msgstr "تصویر محصول نمایش داده شده در سبد خرید و فاکتور"
+
+#: includes/class-donations-custom-payment-admin.php:428
+msgid "Products related to custom payment form"
+msgstr "محصولات مرتبط با فرم پرداخت سفارشی"
+
+#: includes/views/admin-tab-general.php:104
+msgid "Remove Image"
+msgstr "حذف تصویر"
+
+#: includes/views/admin-reports.php:34
+msgid "Reporting System Status:"
+msgstr "وضعیت سیستم گزارش‌گیری:"
+
+#: includes/class-donations-custom-payment-admin.php:175
+#: includes/class-donations-custom-payment-admin.php:176
+#: includes/class-donations-custom-payment-admin.php:192
+#: includes/views/admin-settings-page.php:29
+msgid "Reports"
+msgstr "گزارش‌ها"
+
+#: includes/views/admin-tab-content.php:119
+msgid "Require \"Payment For\" Field:"
+msgstr "اجباری بودن فیلد «بابت پرداخت»:"
+
+#: includes/views/admin-tab-content.php:131
+msgid "Require \"Tracking Code\" Field:"
+msgstr "اجباری بودن فیلد «کد پیگیری»:"
+
+#: includes/views/admin-tab-content.php:64
+msgid "Required"
+msgstr "اجباری"
+
+#: includes/views/admin-tab-general.php:25
+msgid "Right"
+msgstr "راست"
+
+#: includes/views/admin-tab-general.php:66
+msgid "SKU:"
+msgstr "شناسه محصول (SKU):"
+
+#: includes/views/admin-settings-page.php:136
+msgid "Save Settings"
+msgstr "ذخیره تنظیمات"
+
+#: includes/class-donations-custom-payment-helpers.php:209
+msgid "Security error. Please try again."
+msgstr "خطای امنیتی. لطفاً دوباره تلاش کنید."
+
+#: includes/views/admin-tab-general.php:103
+msgid "Select Image"
+msgstr "انتخاب تصویر"
+
+#. translators: %s is the example amounts
+#: includes/views/admin-tab-general.php:122
+msgid "Separate suggested amounts with commas. Example: %s"
+msgstr "مبالغ پیشنهادی را با کاما جدا کنید. مثال: %s"
+
+#: includes/views/admin-tab-help.php:73
+msgid ""
+"Set the amount of each installment and use one unique code for the whole "
+"purchase:"
+msgstr "مبلغ هر قسط را تعیین کنید و برای کل خرید یک کد یکتا به کار ببرید:"
+
+#: includes/class-donations-custom-payment-admin.php:166
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: includes/class-donations-custom-payment-admin.php:143
+msgid "Settings saved successfully!"
+msgstr "تنظیمات با موفقیت ذخیره شد!"
+
+#: includes/views/admin-tab-general.php:86
+msgid "Short Description:"
+msgstr "توضیحات کوتاه:"
+
+#: includes/views/admin-tab-general.php:89
+msgid "Short product description displayed in cart"
+msgstr "توضیحات کوتاه محصول نمایش داده شده در سبد خرید"
+
+#: includes/views/admin-tab-content.php:62
+#: includes/views/admin-tab-content.php:63
+msgid "Show"
+msgstr "نمایش"
+
+#: includes/views/admin-tab-content.php:118
+msgid "Show \"Payment For\" Field:"
+msgstr "نمایش فیلد «بابت پرداخت»:"
+
+#: includes/views/admin-tab-content.php:130
+msgid "Show \"Tracking Code\" Field:"
+msgstr "نمایش فیلد «کد پیگیری»:"
+
+#: includes/views/admin-tab-content.php:108
+msgid "Show Description:"
+msgstr "نمایش توضیحات:"
+
+#: includes/views/admin-tab-content.php:73
+msgid "Show Form Title:"
+msgstr "نمایش عنوان فرم:"
+
+#: includes/views/admin-tab-content.php:87
+msgid "Show Min/Max Information:"
+msgstr "نمایش اطلاعات حداقل/حداکثر:"
+
+#: includes/views/admin-tab-content.php:75
+msgid "Show Suggested Amounts:"
+msgstr "نمایش مبالغ پیشنهادی:"
+
+#: includes/views/admin-tab-content.php:143
+msgid "Show Thank-You Message:"
+msgstr "نمایش پیام تشکر:"
+
+#. translators: %1$s: first order number on this page, %2$s: last order number on this page, %3$s: total number of orders
+#: includes/views/admin-reports-table.php:131
+msgid "Showing %1$s to %2$s of %3$s orders"
+msgstr "نمایش %1$s تا %2$s از %3$s سفارش"
+
+#: includes/class-donations-custom-payment-reports.php:432
+#: includes/views/admin-reports-table.php:65
+msgid "Status"
+msgstr "وضعیت"
+
+#: includes/views/admin-tab-general.php:58
+msgid "Status:"
+msgstr "وضعیت:"
+
+#: includes/views/admin-reports.php:53
+msgid "Successful Orders"
+msgstr "کل سفارش‌های موفق"
+
+#: includes/views/admin-tab-content.php:76
+msgid "Suggested Amounts Text:"
+msgstr "متن مبالغ پیشنهادی:"
+
+#: includes/views/admin-tab-general.php:116
+msgid "Suggested Amounts:"
+msgstr "مبالغ پیشنهادی:"
+
+#: includes/views/admin-tab-design.php:63
+msgid "Suggested Buttons"
+msgstr "دکمه‌های پیشنهادی"
+
+#: includes/views/admin-tab-design.php:67
+msgid "Suggested Buttons Text"
+msgstr "متن دکمه‌های پیشنهادی"
+
+#: includes/views/admin-settings-page.php:64
+msgid "Suggested Options"
+msgstr "گزینه‌های پیشنهادی"
+
+#: includes/views/admin-tab-general.php:24
+msgid "Symbol:"
+msgstr "نماد:"
+
+#: includes/views/admin-tab-design.php:68
+msgid "Text color inside the suggested amount buttons"
+msgstr "رنگ متن داخل دکمه‌های مبلغ پیشنهادی"
+
+#: includes/views/admin-tab-content.php:76
+msgid "Text displayed above the suggested amount buttons"
+msgstr "متن نمایش داده شده بالای دکمه‌های مبلغ پیشنهادی"
+
+#: includes/views/admin-tab-content.php:89
+msgid "Text displayed before the maximum amount"
+msgstr "متنی که قبل از حداکثر مبلغ نمایش داده می‌شود"
+
+#: includes/views/admin-tab-content.php:88
+msgid "Text displayed before the minimum amount"
+msgstr "متنی که قبل از حداقل مبلغ نمایش داده می‌شود"
+
+#: includes/views/admin-tab-content.php:74
+msgid "Text displayed on the payment button (you can use emojis)"
+msgstr "متن نمایش داده شده روی دکمه پرداخت (می‌توانید از ایموجی استفاده کنید)"
+
+#: includes/views/admin-tab-content.php:147
+msgid "Thank-You Message:"
+msgstr "متن پیام تشکر:"
+
+#: includes/views/admin-tab-content.php:144
+msgid "Thank-You Title:"
+msgstr "عنوان پیام تشکر:"
+
+#: includes/views/admin-tab-content.php:151
+msgid "The body text of the thank-you box."
+msgstr "متن اصلی کادر تشکر."
+
+#: includes/views/admin-tab-content.php:144
+msgid "The heading of the thank-you box (you can use emojis)"
+msgstr "عنوان کادر تشکر (می‌توانید از ایموجی استفاده کنید)"
+
+#: includes/views/admin-tab-help.php:89
+msgid ""
+"The tracking code is what ties related payments together. Give every "
+"installment of one purchase (or every payment of one campaign) the same "
+"code. Then, in the Reports page, search that code to see all related "
+"payments side by side, with their total and count."
+msgstr ""
+"کد پیگیری همان چیزی است که پرداخت‌های مرتبط را به هم وصل می‌کند. به هر قسط "
+"از یک خرید (یا هر پرداخت از یک کمپین) همان کد را بدهید. سپس در صفحه "
+"گزارش‌ها آن کد را جستجو کنید تا همه پرداخت‌های مرتبط را کنار هم، با مجموع "
+"و تعدادشان، ببینید."
+
+#: includes/views/admin-tab-help.php:103
+msgid ""
+"There is no automatic recurring charge. Each installment is paid manually "
+"by the customer (most local gateways do not allow charging a card without "
+"the customer present). Send them the next installment link when it is due."
+msgstr ""
+"هیچ کسر خودکار دوره‌ای وجود ندارد. هر قسط به‌صورت دستی توسط مشتری پرداخت "
+"می‌شود (اکثر درگاه‌های داخلی اجازه کسر از کارت بدون حضور مشتری را "
+"نمی‌دهند). لینک قسط بعدی را در زمان سررسید برایش بفرستید."
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:125
+msgid "These amounts will be displayed in your current currency (%s)."
+msgstr "این مبالغ به ارز فعلی شما (%s) نمایش داده خواهند شد."
+
+#: includes/views/admin-tab-general.php:26
+msgid ""
+"These settings are read from WooCommerce. For changes, refer to "
+"WooCommerce settings."
+msgstr ""
+"این تنظیمات از ووکامرس خوانده می‌شود. برای تغییر به تنظیمات ووکامرس مراجعه "
+"کنید."
+
+#: includes/views/admin-tab-general.php:80
+msgid "This name is read from the existing product in WooCommerce."
+msgstr "این نام از محصول موجود در ووکامرس خوانده می‌شود."
+
+#: includes/views/admin-tab-help.php:25
+msgid ""
+"This plugin adds a form where visitors enter a custom amount and pay it "
+"through WooCommerce. It is ideal for two use cases:"
+msgstr ""
+"این افزونه یک فرم اضافه می‌کند که بازدیدکنندگان مبلغ دلخواهی وارد کرده و "
+"از طریق ووکامرس پرداخت می‌کنند. برای دو کاربرد ایده‌آل است:"
+
+#: includes/views/admin-settings-page.php:83
+msgid "This plugin supports links containing amounts. Example:"
+msgstr "این افزونه از لینک‌های حاوی مبلغ پشتیبانی می‌کند. مثال:"
+
+#: includes/views/admin-tab-help.php:81
+msgid ""
+"Tip: to use the code parameter, no visible field is required - a code in "
+"the link is captured automatically. Turn on the \"Tracking Code\" field "
+"(in the Texts tab) only if you also want customers to type it themselves."
+msgstr ""
+"نکته: برای استفاده از پارامتر code هیچ فیلد قابل‌مشاهده‌ای لازم نیست - کد "
+"موجود در لینک خودکار ثبت می‌شود. فیلد «کد پیگیری» (در تب متن‌ها) را فقط "
+"وقتی روشن کنید که بخواهید مشتریان خودشان هم آن را تایپ کنند."
+
+#: includes/views/admin-tab-content.php:72
+msgid "Title displayed at the top of the form (you can use emojis)"
+msgstr "عنوان نمایش داده شده در بالای فرم (می‌توانید از ایموجی استفاده کنید)"
+
+#: includes/views/admin-settings-page.php:77
+msgid "To display the payment form on any page or post, use the shortcode below:"
+msgstr "برای نمایش فرم پرداخت در هر صفحه یا پست، از شورت‌کد زیر استفاده کنید:"
+
+#: includes/views/admin-settings-page.php:102
+msgid ""
+"To use this feature, create a page or post with the name \"pay\" or any "
+"name you want, and place the shortcode in it."
+msgstr ""
+"برای استفاده از این قابلیت، یک برگه با نام \"pay\" یا هر نام دلخواهی که "
+"می‌خواهید ایجاد کنید و شورت‌کد را در آن قرار دهید."
+
+#: includes/views/admin-reports.php:93
+msgid "To:"
+msgstr "تا تاریخ:"
+
+#: includes/views/admin-reports.php:79
+msgid "Today"
+msgstr "امروز"
+
+#: includes/class-donations-custom-payment-helpers.php:227
+msgid "Too many attempts. Please wait a minute and try again."
+msgstr "تعداد تلاش‌ها زیاد است. لطفاً یک دقیقه دیگر دوباره تلاش کنید."
+
+#: includes/views/admin-reports.php:59
+msgid "Total Sales"
+msgstr "مجموع فروش موفق"
+
+#: includes/class-donations-custom-payment-form.php:296
+#: includes/class-donations-custom-payment-form.php:332
+#: includes/class-donations-custom-payment-reports.php:429
+#: includes/views/admin-reports-table.php:59
+msgid "Tracking Code"
+msgstr "کد پیگیری"
+
+#: includes/views/admin-tab-design.php:104
+#: includes/views/admin-tab-design.php:106
+msgid "Transparency:"
+msgstr "شفافیت:"
+
+#: includes/views/admin-reports.php:36
+msgid "Using HPOS tables (New)"
+msgstr "استفاده از جداول HPOS (جدید)"
+
+#: includes/views/admin-reports.php:38
+msgid "Using traditional WordPress tables"
+msgstr "استفاده از جداول سنتی وردپرس"
+
+#: includes/views/admin-reports-table.php:107
+msgid "View"
+msgstr "مشاهده"
+
+#: includes/views/admin-tab-help.php:53
+msgid "What it does"
+msgstr "کارش چیست"
+
+#: includes/views/admin-tab-content.php:119
+msgid "Whether filling the payment purpose field is mandatory"
+msgstr "آیا پر کردن فیلد بابت پرداخت الزامی باشد یا خیر"
+
+#: includes/views/admin-tab-content.php:131
+msgid ""
+"Whether filling the tracking code field is mandatory (only applies when "
+"the field is shown)"
+msgstr ""
+"آیا پر کردن فیلد کد پیگیری الزامی باشد (فقط وقتی فیلد نمایش داده می‌شود "
+"اعمال می‌شود)"
+
+#: includes/views/admin-tab-content.php:108
+msgid "Whether to show description text in the form or not"
+msgstr "آیا متن توضیحات در فرم نمایش داده شود یا نه"
+
+#: includes/views/admin-tab-content.php:87
+msgid ""
+"Whether to show minimum and maximum amount information below the input "
+"field"
+msgstr "آیا اطلاعات حداقل و حداکثر مبلغ زیر فیلد ورودی نمایش داده شود"
+
+#: includes/views/admin-tab-content.php:143
+msgid "Whether to show the custom thank-you message after payment"
+msgstr "آیا پیام تشکر سفارشی بعد از پرداخت نمایش داده شود یا خیر"
+
+#: includes/views/admin-tab-content.php:73
+msgid "Whether to show the form title or not"
+msgstr "آیا عنوان فرم نمایش داده شود یا نه"
+
+#: includes/views/admin-tab-content.php:75
+msgid "Whether to show the suggested amount buttons on the form"
+msgstr "آیا دکمه‌های مبلغ پیشنهادی در فرم نمایش داده شوند یا خیر"
+
+#: includes/views/admin-settings-page.php:92
+msgid ""
+"You can also pass an optional description that pre-fills the \"Payment "
+"For\" field:"
+msgstr ""
+"همچنین می‌توانید یک توضیح اختیاری ارسال کنید که فیلد «بابت پرداخت» را از "
+"قبل پر می‌کند:"
+
+#: includes/views/admin-tab-help.php:46
+msgid ""
+"You can pre-fill the form through the link you send to customers. Three "
+"optional parameters are supported:"
+msgstr ""
+"می‌توانید فرم را از طریق لینکی که برای مشتریان می‌فرستید از قبل پر کنید. "
+"سه پارامتر اختیاری پشتیبانی می‌شوند:"
+
+#: includes/class-donations-custom-payment-reports.php:395
+msgid "You do not have permission to export reports."
+msgstr "شما دسترسی لازم برای خروجی گرفتن از گزارش‌ها را ندارید."
+
+#: includes/class-donations-custom-payment-reports.php:572
+msgid "You do not have permission to view reports."
+msgstr "شما دسترسی لازم برای مشاهده گزارش‌ها را ندارید."
+
+#: includes/views/admin-tab-help.php:29
+msgid "a customer pays a purchase in several parts, one payment at a time."
+msgstr "مشتری یک خرید را در چند بخش، هر بار یک پرداخت، می‌پردازد."
+
+#: includes/views/admin-tab-help.php:28
+msgid "supporters choose how much to give."
+msgstr "حامیان خودشان مبلغ کمک را انتخاب می‌کنند."
+
+#: includes/views/admin-reports-table.php:145
+#: includes/views/admin-reports-table.php:148
+msgid "← Previous"
+msgstr "← قبلی"
+
+#: includes/views/admin-settings-page.php:28
+msgid "⚙️ Custom Amount Settings"
+msgstr "⚙️ تنظیمات مبلغ دلخواه"
+
+#: includes/views/admin-settings-page.php:110
+msgid "⚙️ General Settings"
+msgstr "⚙️ تنظیمات کلی"
+
+#: includes/views/admin-tab-help.php:99
+msgid "⚠️ Good to know (limitations)"
+msgstr "⚠️ خوب است بدانید (محدودیت‌ها)"
+
+#: includes/views/admin-tab-general.php:113
+msgid "⚡ Suggested Amounts"
+msgstr "⚡ مبالغ پیشنهادی"
+
+#: includes/class-donations-custom-payment-helpers.php:332
+msgid "⚡ Suggested Amounts:"
+msgstr "⚡ مبالغ پیشنهادی:"
+
+#: includes/views/admin-tab-design.php:130
+msgid "✨ Text Colors"
+msgstr "✨ رنگ‌های متون"
+
+#: includes/views/admin-settings-page.php:113
+msgid "❓ Guide"
+msgstr "❓ راهنما"
+
+#: includes/class-donations-custom-payment-helpers.php:324
+msgid "🎉 Thank you for your payment!"
+msgstr "🎉 از پرداخت شما سپاسگزاریم!"
+
+#: includes/views/admin-tab-content.php:139
+msgid "🎉 Thank-You Message"
+msgstr "🎉 پیام تشکر"
+
+#: includes/views/admin-tab-design.php:119
+msgid "🎨 Background Colors"
+msgstr "🎨 رنگ‌های پس‌زمینه"
+
+#: includes/views/admin-settings-page.php:112
+msgid "🎨 Colors and Design"
+msgstr "🎨 رنگ‌ها و طراحی"
+
+#: includes/views/admin-tab-content.php:69
+msgid "🏷️ Titles & Button"
+msgstr "🏷️ عنوان‌ها و دکمه"
+
+#: includes/views/admin-tab-help.php:23
+msgid "💡 What this plugin does"
+msgstr "💡 این افزونه چه کاری انجام می‌دهد"
+
+#: includes/class-donations-custom-payment-helpers.php:313
+msgid "💰 Amount (in Tomans)"
+msgstr "💰 مبلغ (به تومان)"
+
+#: includes/views/admin-tab-content.php:83
+msgid "💰 Amount Field"
+msgstr "💰 فیلد مبلغ"
+
+#: includes/views/admin-tab-general.php:18
+msgid "💰 Amount Settings"
+msgstr "💰 تنظیمات مبلغ"
+
+#: includes/views/admin-tab-general.php:21
+msgid "💱 Current Currency Information"
+msgstr "💱 اطلاعات ارز فعلی"
+
+#: includes/class-donations-custom-payment-helpers.php:307
+msgid "💳 Payment Form"
+msgstr "💳 فرم پرداخت"
+
+#: includes/views/admin-tab-content.php:96
+msgid "📄 Description"
+msgstr "📄 توضیحات"
+
+#: includes/views/admin-reports.php:76
+msgid "📅 Time Filter:"
+msgstr "📅 فیلتر زمانی:"
+
+#: includes/views/admin-tab-general.php:56
+msgid "📋 Current Product Information"
+msgstr "📋 اطلاعات محصول فعلی"
+
+#: includes/views/admin-tab-content.php:115
+msgid "📝 \"Payment For\" Field"
+msgstr "📝 فیلد «بابت پرداخت»"
+
+#: includes/views/admin-tab-help.php:35
+msgid "📝 Basic usage"
+msgstr "📝 استفاده پایه"
+
+#: includes/views/admin-settings-page.php:76
+msgid "📝 How to Use:"
+msgstr "📝 نحوه استفاده:"
+
+#: includes/class-donations-custom-payment-helpers.php:319
+msgid "📝 Payment For:"
+msgstr "📝 بابت پرداخت:"
+
+#: includes/views/admin-settings-page.php:111
+msgid "📝 Texts and Titles"
+msgstr "📝 متون و عناوین"
+
+#: includes/views/admin-reports.php:99
+msgid "🔍 Search:"
+msgstr "🔍 جستجو:"
+
+#: includes/views/admin-tab-content.php:127
+msgid "🔖 \"Tracking Code\" Field"
+msgstr "🔖 فیلد «کد پیگیری»"
+
+#: includes/class-donations-custom-payment-helpers.php:322
+msgid "🔖 Tracking Code:"
+msgstr "🔖 کد پیگیری:"
+
+#: includes/views/admin-tab-help.php:87
+msgid "🔖 Tracking code &amp; reports"
+msgstr "🔖 کد پیگیری و گزارش‌ها"
+
+#: includes/views/admin-tab-help.php:44
+msgid "🔗 Smart payment links"
+msgstr "🔗 لینک‌های هوشمند پرداخت"
+
+#: includes/views/admin-settings-page.php:81
+msgid "🔗 Support for links containing amounts"
+msgstr "🔗 پشتیبانی از لینک‌های حاوی مبلغ"
+
+#: includes/views/admin-reports-table.php:117
+msgid "😔 No orders found"
+msgstr "😔 هیچ سفارشی یافت نشد"
+
+#: includes/class-donations-custom-payment-helpers.php:309
+msgid "🚀 Continue Payment"
+msgstr "🚀 ادامه پرداخت"
+
+#: includes/views/admin-tab-general.php:53
+msgid "🛒 Product Settings"
+msgstr "🛒 تنظیمات محصول"
+

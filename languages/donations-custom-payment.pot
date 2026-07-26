@@ -1,0 +1,1074 @@
+# Copyright (C) 2026 Mostafa Sadeghi
+# This file is distributed under the same license as the Donations & Custom Payment package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Donations & Custom Payment 7.7.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/donations-custom-payment\n"
+"POT-Creation-Date: 2026-07-25 12:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-07-25 12:00+0000\n"
+"Last-Translator: Mostafa Sadeghi\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: build_i18n.py\n"
+
+#. Plugin Name of the plugin
+#: donations-custom-payment.php
+msgid "Donations & Custom Amount for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: donations-custom-payment.php
+msgid ""
+"Let visitors pay a custom amount through WooCommerce - perfect for "
+"donations, fundraising, pay-what-you-want, and installment payments. "
+"Includes a flexible payment form, smart pre-filled links, tracking codes, "
+"and a full reporting system. Use shortcode "
+"[donations_custom_payment_form]."
+msgstr ""
+
+#: includes/views/admin-tab-content.php:120
+msgid "\"Payment For\" Field Label:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:132
+msgid "\"Tracking Code\" Field Label:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:140
+msgid ""
+"A message shown to the customer on the \"order received\" page after a "
+"successful payment (only for payments made through this form). Word it to "
+"match your use case - e.g. a warm note for donations, or a confirmation "
+"for installment payments."
+msgstr ""
+
+#: includes/views/admin-tab-content.php:130
+msgid ""
+"A short code (e.g. an installment contract or a donation campaign) used to "
+"group related payments in reports. It can be pre-filled from a link with "
+"?code=... even while this field is hidden."
+msgstr ""
+
+#: includes/views/admin-reports-table.php:66
+msgid "Actions"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:101
+msgid "Additional description displayed below the amount field..."
+msgstr ""
+
+#: includes/views/admin-reports.php:47
+msgid "All Orders"
+msgstr ""
+
+#: includes/views/admin-reports.php:78
+msgid "All Times"
+msgstr ""
+
+#: includes/class-donations-custom-payment-reports.php:427
+#: includes/views/admin-reports-table.php:57
+msgid "Amount"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:32
+msgid "Amount Field"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:47
+msgid "Amount Field Label"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:86
+msgid "Amount Field Label:"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:71
+msgid "Amount Info Text"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:51
+msgid "Amount Input Text"
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:231
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: includes/views/admin-tab-content.php:118
+msgid ""
+"An optional text field where the payer writes what the payment is for "
+"(e.g. installment number or donation intent). It is saved on the order and "
+"shown in reports."
+msgstr ""
+
+#: includes/views/admin-reports.php:106
+msgid "Apply Filter"
+msgstr ""
+
+#: includes/views/admin-reports.php:65
+msgid "Average Sales"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:33
+msgid "Background color for the amount input field"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:25
+msgid "Background color for the entire form"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:29
+msgid "Background color for the payment button"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:37
+msgid "Background color of the description box"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:64
+msgid "Background color of the suggested amount buttons"
+msgstr ""
+
+#: includes/views/admin-reports.php:111
+msgid "Clear Filter"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:48
+msgid "Color of the amount input field label text"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:44
+msgid "Color of the main form title text"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:60
+msgid "Color of the text inside the description box"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:56
+msgid "Color of the text on the payment button"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:72
+msgid "Color of the text showing minimum and maximum amount"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:52
+msgid "Color of the text that user enters in the amount field"
+msgstr ""
+
+#: includes/class-donations-custom-payment-admin.php:443
+msgid "Configure"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:37
+msgid ""
+"Create a page (for example named \"pay\"), and place this shortcode inside "
+"it:"
+msgstr ""
+
+#: includes/class-donations-custom-payment-reports.php:428
+msgid "Currency"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:23
+msgid "Currency:"
+msgstr ""
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:70
+msgid "Current Currency: %s"
+msgstr ""
+
+#: includes/class-donations-custom-payment-admin.php:155
+msgid "Custom Amount"
+msgstr ""
+
+#: includes/class-donations-custom-payment-admin.php:154
+#: includes/class-donations-custom-payment-admin.php:165
+msgid "Custom Amount Settings"
+msgstr ""
+
+#: includes/class-donations-custom-payment-admin.php:79
+#: includes/class-donations-custom-payment-admin.php:86
+#: includes/class-donations-custom-payment-admin.php:134
+#: includes/class-donations-custom-payment-helpers.php:305
+msgid "Custom Payment"
+msgstr ""
+
+#: includes/class-donations-custom-payment-admin.php:424
+msgid "Custom Payment Fee"
+msgstr ""
+
+#: includes/views/admin-reports.php:83
+msgid "Custom Range"
+msgstr ""
+
+#: includes/class-donations-custom-payment-reports.php:425
+#: includes/views/admin-reports-table.php:55
+msgid "Customer Name"
+msgstr ""
+
+#: includes/class-donations-custom-payment-reports.php:431
+#: includes/views/admin-reports-table.php:64
+msgid "Date"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:36
+msgid "Description Box"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:59
+msgid "Description Text"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:99
+msgid "Description Text:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:103
+msgid ""
+"Description text displayed below the amount field. You can write useful "
+"information, guidance, or necessary warnings here."
+msgstr ""
+
+#: includes/class-donations-custom-payment-core.php:174
+msgid ""
+"Donations & Custom Payment requires WooCommerce to be installed and "
+"activated."
+msgstr ""
+
+#: includes/views/admin-tab-help.php:28
+msgid "Donations / fundraising:"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:104
+msgid ""
+"Each installment becomes its own separate order, linked to the others only "
+"by the shared tracking code."
+msgstr ""
+
+#: includes/class-donations-custom-payment-reports.php:426
+#: includes/views/admin-reports-table.php:56
+msgid "Email"
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:229
+msgid "Error adding to cart. Please try again."
+msgstr ""
+
+#: includes/views/admin-tab-help.php:76
+msgid "Example - donation campaign"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:72
+msgid "Example - installment payment"
+msgstr ""
+
+#. translators: %s is the minimum amount example
+#: includes/views/form-front.php:70
+msgid "Example: %s"
+msgstr ""
+
+#: includes/views/form-front.php:117
+msgid "Example: MOB-AHM"
+msgstr ""
+
+#: includes/views/form-front.php:101
+msgid "Example: Second installment"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:149
+msgid ""
+"Example: Thank you for your generous support! Your payment has been "
+"received."
+msgstr ""
+
+#: includes/views/admin-reports.php:117
+msgid "Export CSV"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:24
+msgid "Form Background"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:43
+msgid "Form Title"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:72
+msgid "Form Title:"
+msgstr ""
+
+#: includes/views/admin-reports.php:89
+msgid "From:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:62
+#: includes/views/admin-tab-content.php:63
+msgid "Hide"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:89
+msgid ""
+"In this example, the amount 55000 is automatically placed in the amount "
+"field."
+msgstr ""
+
+#: includes/views/admin-tab-help.php:29
+msgid "Installment payments:"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:102
+msgid ""
+"Installments are tracked by code, not counted automatically. The plugin "
+"groups payments that share a code, but it does not calculate \"how many "
+"installments remain\" for you - you read that from the grouped list."
+msgstr ""
+
+#: includes/views/admin-tab-content.php:120
+msgid "Label displayed above the payment purpose field (you can use emojis)"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:132
+msgid "Label displayed above the tracking code field (you can use emojis)"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:86
+msgid "Label for the amount input field (you can use emojis)"
+msgstr ""
+
+#: includes/views/admin-reports.php:81
+msgid "Last Month"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:67
+msgid "Last Updated:"
+msgstr ""
+
+#: includes/views/admin-reports.php:80
+msgid "Last Week"
+msgstr ""
+
+#: includes/views/admin-reports.php:82
+msgid "Last Year"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:77
+msgid "Leave the amount out so supporters choose it, and use a campaign code:"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:25
+msgid "Left"
+msgstr ""
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:60
+msgid "Maximum Amount (%s)"
+msgstr ""
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:43
+msgid "Maximum Amount (%s):"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:89
+msgid "Maximum Text:"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:47
+msgid "Maximum payment amount by users"
+msgstr ""
+
+#. translators: %s is the maximum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:219
+msgid "Maximum payment amount is %s."
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:338
+msgid "Maximum:"
+msgstr ""
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:54
+msgid "Minimum Amount (%s)"
+msgstr ""
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:33
+msgid "Minimum Amount (%s):"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:88
+msgid "Minimum Text:"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:37
+msgid "Minimum payment amount by users"
+msgstr ""
+
+#. translators: %s is the minimum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:215
+msgid "Minimum payment amount is %s."
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:337
+msgid "Minimum:"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:78
+msgid "Name displayed in cart and invoice"
+msgstr ""
+
+#: includes/views/admin-reports.php:102
+msgid "Name, email, order #, amount, code or \"Payment For\"..."
+msgstr ""
+
+#: includes/views/admin-reports-table.php:182
+#: includes/views/admin-reports-table.php:185
+msgid "Next →"
+msgstr ""
+
+#: includes/class-donations-custom-payment-assets.php:187
+#: includes/views/admin-tab-general.php:100
+msgid "No Image"
+msgstr ""
+
+#: includes/views/admin-reports-table.php:118
+msgid ""
+"No orders have been registered in the selected time range or with the "
+"searched keyword."
+msgstr ""
+
+#: includes/views/admin-settings-page.php:101
+msgid "Note:"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:98
+msgid ""
+"Note: the \"Payment For\" field must be enabled in the settings for the "
+"description to be filled in."
+msgstr ""
+
+#: includes/views/admin-tab-content.php:64
+msgid "Optional"
+msgstr ""
+
+#: includes/class-donations-custom-payment-reports.php:424
+#: includes/views/admin-reports-table.php:54
+msgid "Order Number"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:92
+msgid ""
+"Orders created through this plugin are also marked in the WooCommerce "
+"Orders list (the \"Custom Payment\" column shows the code), so you can "
+"spot them at a glance."
+msgstr ""
+
+#: includes/views/admin-tab-help.php:52
+msgid "Parameter"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:28
+msgid "Payment Button"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:55
+msgid "Payment Button Text"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:74
+msgid "Payment Button Text:"
+msgstr ""
+
+#: includes/class-donations-custom-payment-form.php:289
+#: includes/class-donations-custom-payment-form.php:327
+#: includes/class-donations-custom-payment-reports.php:430
+#: includes/views/admin-reports-table.php:62
+msgid "Payment For"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:101
+msgid ""
+"Payments are collected under a single virtual product (\"Custom "
+"Payment\"). They are not linked to your real store products, so product "
+"stock is not reduced and the amount does not appear under a specific "
+"product in WooCommerce sales reports."
+msgstr ""
+
+#. translators: %1$s is minimum amount, %2$s is maximum amount, %3$s is currency name
+#: includes/class-donations-custom-payment-assets.php:83
+msgid "Please enter a valid amount between %1$s and %2$s %3$s."
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:211
+msgid "Please enter an amount."
+msgstr ""
+
+#. translators: %s is the maximum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:221
+msgid "Please fill in the payment purpose field."
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:223
+msgid "Please fill in the tracking code field."
+msgstr ""
+
+#: includes/class-donations-custom-payment-form.php:189
+msgid "Please install and activate WooCommerce plugin first."
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:225
+msgid "Please wait a moment and try again."
+msgstr ""
+
+#: includes/class-donations-custom-payment-admin.php:287
+#: includes/class-donations-custom-payment-form.php:116
+msgid "Plugin error: Helper class not found."
+msgstr ""
+
+#: includes/views/admin-tab-general.php:25
+msgid "Position:"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:67
+msgid "Pre-fills the \"Payment For\" field."
+msgstr ""
+
+#: includes/views/admin-tab-help.php:59
+msgid "Pre-fills the amount field."
+msgstr ""
+
+#: includes/views/admin-tab-help.php:63
+msgid "Pre-fills the tracking code (installment contract or campaign)."
+msgstr ""
+
+#: includes/views/admin-tab-content.php:104
+#: includes/views/admin-tab-content.php:152
+msgid "Press Enter for new line. Simple HTML is supported."
+msgstr ""
+
+#: includes/views/admin-tab-general.php:93
+msgid "Product Image:"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:73
+msgid "Product Name:"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:62
+msgid "Product does not exist"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:60
+msgid "Product exists"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:106
+msgid "Product image displayed in cart and invoice"
+msgstr ""
+
+#: includes/class-donations-custom-payment-admin.php:428
+msgid "Products related to custom payment form"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:104
+msgid "Remove Image"
+msgstr ""
+
+#: includes/views/admin-reports.php:34
+msgid "Reporting System Status:"
+msgstr ""
+
+#: includes/class-donations-custom-payment-admin.php:175
+#: includes/class-donations-custom-payment-admin.php:176
+#: includes/class-donations-custom-payment-admin.php:192
+#: includes/views/admin-settings-page.php:29
+msgid "Reports"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:119
+msgid "Require \"Payment For\" Field:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:131
+msgid "Require \"Tracking Code\" Field:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:64
+msgid "Required"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:25
+msgid "Right"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:66
+msgid "SKU:"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:136
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:209
+msgid "Security error. Please try again."
+msgstr ""
+
+#: includes/views/admin-tab-general.php:103
+msgid "Select Image"
+msgstr ""
+
+#. translators: %s is the example amounts
+#: includes/views/admin-tab-general.php:122
+msgid "Separate suggested amounts with commas. Example: %s"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:73
+msgid ""
+"Set the amount of each installment and use one unique code for the whole "
+"purchase:"
+msgstr ""
+
+#: includes/class-donations-custom-payment-admin.php:166
+msgid "Settings"
+msgstr ""
+
+#: includes/class-donations-custom-payment-admin.php:143
+msgid "Settings saved successfully!"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:86
+msgid "Short Description:"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:89
+msgid "Short product description displayed in cart"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:62
+#: includes/views/admin-tab-content.php:63
+msgid "Show"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:118
+msgid "Show \"Payment For\" Field:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:130
+msgid "Show \"Tracking Code\" Field:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:108
+msgid "Show Description:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:73
+msgid "Show Form Title:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:87
+msgid "Show Min/Max Information:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:75
+msgid "Show Suggested Amounts:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:143
+msgid "Show Thank-You Message:"
+msgstr ""
+
+#. translators: %1$s: first order number on this page, %2$s: last order number on this page, %3$s: total number of orders
+#: includes/views/admin-reports-table.php:131
+msgid "Showing %1$s to %2$s of %3$s orders"
+msgstr ""
+
+#: includes/class-donations-custom-payment-reports.php:432
+#: includes/views/admin-reports-table.php:65
+msgid "Status"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:58
+msgid "Status:"
+msgstr ""
+
+#: includes/views/admin-reports.php:53
+msgid "Successful Orders"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:76
+msgid "Suggested Amounts Text:"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:116
+msgid "Suggested Amounts:"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:63
+msgid "Suggested Buttons"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:67
+msgid "Suggested Buttons Text"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:64
+msgid "Suggested Options"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:24
+msgid "Symbol:"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:68
+msgid "Text color inside the suggested amount buttons"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:76
+msgid "Text displayed above the suggested amount buttons"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:89
+msgid "Text displayed before the maximum amount"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:88
+msgid "Text displayed before the minimum amount"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:74
+msgid "Text displayed on the payment button (you can use emojis)"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:147
+msgid "Thank-You Message:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:144
+msgid "Thank-You Title:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:151
+msgid "The body text of the thank-you box."
+msgstr ""
+
+#: includes/views/admin-tab-content.php:144
+msgid "The heading of the thank-you box (you can use emojis)"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:89
+msgid ""
+"The tracking code is what ties related payments together. Give every "
+"installment of one purchase (or every payment of one campaign) the same "
+"code. Then, in the Reports page, search that code to see all related "
+"payments side by side, with their total and count."
+msgstr ""
+
+#: includes/views/admin-tab-help.php:103
+msgid ""
+"There is no automatic recurring charge. Each installment is paid manually "
+"by the customer (most local gateways do not allow charging a card without "
+"the customer present). Send them the next installment link when it is due."
+msgstr ""
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:125
+msgid "These amounts will be displayed in your current currency (%s)."
+msgstr ""
+
+#: includes/views/admin-tab-general.php:26
+msgid ""
+"These settings are read from WooCommerce. For changes, refer to "
+"WooCommerce settings."
+msgstr ""
+
+#: includes/views/admin-tab-general.php:80
+msgid "This name is read from the existing product in WooCommerce."
+msgstr ""
+
+#: includes/views/admin-tab-help.php:25
+msgid ""
+"This plugin adds a form where visitors enter a custom amount and pay it "
+"through WooCommerce. It is ideal for two use cases:"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:83
+msgid "This plugin supports links containing amounts. Example:"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:81
+msgid ""
+"Tip: to use the code parameter, no visible field is required - a code in "
+"the link is captured automatically. Turn on the \"Tracking Code\" field "
+"(in the Texts tab) only if you also want customers to type it themselves."
+msgstr ""
+
+#: includes/views/admin-tab-content.php:72
+msgid "Title displayed at the top of the form (you can use emojis)"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:77
+msgid "To display the payment form on any page or post, use the shortcode below:"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:102
+msgid ""
+"To use this feature, create a page or post with the name \"pay\" or any "
+"name you want, and place the shortcode in it."
+msgstr ""
+
+#: includes/views/admin-reports.php:93
+msgid "To:"
+msgstr ""
+
+#: includes/views/admin-reports.php:79
+msgid "Today"
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:227
+msgid "Too many attempts. Please wait a minute and try again."
+msgstr ""
+
+#: includes/views/admin-reports.php:59
+msgid "Total Sales"
+msgstr ""
+
+#: includes/class-donations-custom-payment-form.php:296
+#: includes/class-donations-custom-payment-form.php:332
+#: includes/class-donations-custom-payment-reports.php:429
+#: includes/views/admin-reports-table.php:59
+msgid "Tracking Code"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:104
+#: includes/views/admin-tab-design.php:106
+msgid "Transparency:"
+msgstr ""
+
+#: includes/views/admin-reports.php:36
+msgid "Using HPOS tables (New)"
+msgstr ""
+
+#: includes/views/admin-reports.php:38
+msgid "Using traditional WordPress tables"
+msgstr ""
+
+#: includes/views/admin-reports-table.php:107
+msgid "View"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:53
+msgid "What it does"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:119
+msgid "Whether filling the payment purpose field is mandatory"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:131
+msgid ""
+"Whether filling the tracking code field is mandatory (only applies when "
+"the field is shown)"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:108
+msgid "Whether to show description text in the form or not"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:87
+msgid ""
+"Whether to show minimum and maximum amount information below the input "
+"field"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:143
+msgid "Whether to show the custom thank-you message after payment"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:73
+msgid "Whether to show the form title or not"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:75
+msgid "Whether to show the suggested amount buttons on the form"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:92
+msgid ""
+"You can also pass an optional description that pre-fills the \"Payment "
+"For\" field:"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:46
+msgid ""
+"You can pre-fill the form through the link you send to customers. Three "
+"optional parameters are supported:"
+msgstr ""
+
+#: includes/class-donations-custom-payment-reports.php:395
+msgid "You do not have permission to export reports."
+msgstr ""
+
+#: includes/class-donations-custom-payment-reports.php:572
+msgid "You do not have permission to view reports."
+msgstr ""
+
+#: includes/views/admin-tab-help.php:29
+msgid "a customer pays a purchase in several parts, one payment at a time."
+msgstr ""
+
+#: includes/views/admin-tab-help.php:28
+msgid "supporters choose how much to give."
+msgstr ""
+
+#: includes/views/admin-reports-table.php:145
+#: includes/views/admin-reports-table.php:148
+msgid "← Previous"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:28
+msgid "⚙️ Custom Amount Settings"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:110
+msgid "⚙️ General Settings"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:99
+msgid "⚠️ Good to know (limitations)"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:113
+msgid "⚡ Suggested Amounts"
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:332
+msgid "⚡ Suggested Amounts:"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:130
+msgid "✨ Text Colors"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:113
+msgid "❓ Guide"
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:324
+msgid "🎉 Thank you for your payment!"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:139
+msgid "🎉 Thank-You Message"
+msgstr ""
+
+#: includes/views/admin-tab-design.php:119
+msgid "🎨 Background Colors"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:112
+msgid "🎨 Colors and Design"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:69
+msgid "🏷️ Titles & Button"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:23
+msgid "💡 What this plugin does"
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:313
+msgid "💰 Amount (in Tomans)"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:83
+msgid "💰 Amount Field"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:18
+msgid "💰 Amount Settings"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:21
+msgid "💱 Current Currency Information"
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:307
+msgid "💳 Payment Form"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:96
+msgid "📄 Description"
+msgstr ""
+
+#: includes/views/admin-reports.php:76
+msgid "📅 Time Filter:"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:56
+msgid "📋 Current Product Information"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:115
+msgid "📝 \"Payment For\" Field"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:35
+msgid "📝 Basic usage"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:76
+msgid "📝 How to Use:"
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:319
+msgid "📝 Payment For:"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:111
+msgid "📝 Texts and Titles"
+msgstr ""
+
+#: includes/views/admin-reports.php:99
+msgid "🔍 Search:"
+msgstr ""
+
+#: includes/views/admin-tab-content.php:127
+msgid "🔖 \"Tracking Code\" Field"
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:322
+msgid "🔖 Tracking Code:"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:87
+msgid "🔖 Tracking code &amp; reports"
+msgstr ""
+
+#: includes/views/admin-tab-help.php:44
+msgid "🔗 Smart payment links"
+msgstr ""
+
+#: includes/views/admin-settings-page.php:81
+msgid "🔗 Support for links containing amounts"
+msgstr ""
+
+#: includes/views/admin-reports-table.php:117
+msgid "😔 No orders found"
+msgstr ""
+
+#: includes/class-donations-custom-payment-helpers.php:309
+msgid "🚀 Continue Payment"
+msgstr ""
+
+#: includes/views/admin-tab-general.php:53
+msgid "🛒 Product Settings"
+msgstr ""
+

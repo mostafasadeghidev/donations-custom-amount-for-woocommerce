@@ -1,0 +1,1139 @@
+# Central Kurdish (Sorani) translation for Donations & Custom Payment
+# Copyright (C) 2026 Mostafa Sadeghi
+# This file is distributed under the same license as the Donations & Custom Payment package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Donations & Custom Payment 7.7.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/donations-custom-payment\n"
+"POT-Creation-Date: 2026-07-25 12:00+0000\n"
+"PO-Revision-Date: 2026-07-25 12:00+0000\n"
+"Last-Translator: Mostafa Sadeghi\n"
+"Language-Team: Kurdish (Sorani)\n"
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: build_i18n.py\n"
+
+#. Plugin Name of the plugin
+#: donations-custom-payment.php
+msgid "Donations & Custom Amount for WooCommerce"
+msgstr "بەخشین و بڕی دڵخواز بۆ ووکۆمێرس"
+
+#. Description of the plugin
+#: donations-custom-payment.php
+msgid ""
+"Let visitors pay a custom amount through WooCommerce - perfect for "
+"donations, fundraising, pay-what-you-want, and installment payments. "
+"Includes a flexible payment form, smart pre-filled links, tracking codes, "
+"and a full reporting system. Use shortcode "
+"[donations_custom_payment_form]."
+msgstr ""
+"ڕێگە بە سەردانکەران بدە بڕێکی دڵخواز لە ڕێگەی ووکۆمێرسەوە بدەن - نایاب بۆ "
+"بەخشین، کۆکردنەوەی یارمەتی، پارەدان بە دڵخواز و پارەدانی قیستی. فۆرمێکی "
+"پارەدانی نەرم، لینکی زیرەکی پێشوەخت پڕکراوە، کۆدی بەدواداچوون و سیستەمێکی "
+"ڕاپۆرتی تەواو لەخۆدەگرێت. شۆرتکۆدی [donations_custom_payment_form] "
+"بەکاربهێنە."
+
+#: includes/views/admin-tab-content.php:120
+msgid "\"Payment For\" Field Label:"
+msgstr "ناونیشانی خانەی «پارەدان بۆ»:"
+
+#: includes/views/admin-tab-content.php:132
+msgid "\"Tracking Code\" Field Label:"
+msgstr "ناونیشانی خانەی «کۆدی بەدواداچوون»:"
+
+#: includes/views/admin-tab-content.php:140
+msgid ""
+"A message shown to the customer on the \"order received\" page after a "
+"successful payment (only for payments made through this form). Word it to "
+"match your use case - e.g. a warm note for donations, or a confirmation "
+"for installment payments."
+msgstr ""
+"پەیامێک کە دوای پارەدانی سەرکەوتوو لە پەڕەی «داواکاری وەرگیرا» بۆ کڕیار "
+"پیشان دەدرێت (تەنها بۆ ئەو پارەدانانەی لە ڕێگەی ئەم فۆرمەوە کراون). "
+"دەقەکەی بەگوێرەی بەکارهێنانەکەت بنووسە - بۆ نموونە تێبینییەکی گەرم بۆ "
+"بەخشین، یان پشتڕاستکردنەوەیەک بۆ پارەدانی قیستی."
+
+#: includes/views/admin-tab-content.php:130
+msgid ""
+"A short code (e.g. an installment contract or a donation campaign) used to "
+"group related payments in reports. It can be pre-filled from a link with "
+"?code=... even while this field is hidden."
+msgstr ""
+"کۆدێکی کورت (بۆ نموونە گرێبەستی قیستی یان کەمپەینی بەخشین) کە بۆ "
+"کۆکردنەوەی پارەدانە پەیوەندیدارەکان لە ڕاپۆرتەکاندا بەکاردێت. تەنانەت "
+"کاتێک ئەم خانەیە شاراوەیە، دەکرێت لە لینکێکی ?code=... پێشوەخت پڕبکرێتەوە."
+
+#: includes/views/admin-reports-table.php:66
+msgid "Actions"
+msgstr "کردارەکان"
+
+#: includes/views/admin-tab-content.php:101
+msgid "Additional description displayed below the amount field..."
+msgstr "وەسفی زیادە کە لە ژێر خانەی بڕەکە پیشان دەدرێت..."
+
+#: includes/views/admin-reports.php:47
+msgid "All Orders"
+msgstr "هەموو داواکارییەکان"
+
+#: includes/views/admin-reports.php:78
+msgid "All Times"
+msgstr "هەموو کاتەکان"
+
+#: includes/class-donations-custom-payment-reports.php:427
+#: includes/views/admin-reports-table.php:57
+msgid "Amount"
+msgstr "بڕ"
+
+#: includes/views/admin-tab-design.php:32
+msgid "Amount Field"
+msgstr "خانەی بڕ"
+
+#: includes/views/admin-tab-design.php:47
+msgid "Amount Field Label"
+msgstr "ناونیشانی خانەی بڕ"
+
+#: includes/views/admin-tab-content.php:86
+msgid "Amount Field Label:"
+msgstr "ناونیشانی خانەی بڕ:"
+
+#: includes/views/admin-tab-design.php:71
+msgid "Amount Info Text"
+msgstr "دەقی زانیاری بڕ"
+
+#: includes/views/admin-tab-design.php:51
+msgid "Amount Input Text"
+msgstr "دەقی نووسینی بڕ"
+
+#: includes/class-donations-custom-payment-helpers.php:231
+msgid "An error occurred. Please try again."
+msgstr "هەڵەیەک ڕوویدا. تکایە دووبارە هەوڵ بدەرەوە."
+
+#: includes/views/admin-tab-content.php:118
+msgid ""
+"An optional text field where the payer writes what the payment is for "
+"(e.g. installment number or donation intent). It is saved on the order and "
+"shown in reports."
+msgstr ""
+"خانەیەکی دەقی ئارەزوومەندانە کە پارەدەر تێیدا دەنووسێت پارەدانەکە بۆ چییە "
+"(بۆ نموونە ژمارەی قیست یان مەبەستی بەخشین). لەسەر داواکارییەکە پاشەکەوت "
+"دەکرێت و لە ڕاپۆرتەکاندا پیشان دەدرێت."
+
+#: includes/views/admin-reports.php:106
+msgid "Apply Filter"
+msgstr "جێبەجێکردنی فلتەر"
+
+#: includes/views/admin-reports.php:65
+msgid "Average Sales"
+msgstr "تێکڕای فرۆش"
+
+#: includes/views/admin-tab-design.php:33
+msgid "Background color for the amount input field"
+msgstr "ڕەنگی پاشبنەمای خانەی نووسینی بڕ"
+
+#: includes/views/admin-tab-design.php:25
+msgid "Background color for the entire form"
+msgstr "ڕەنگی پاشبنەمای هەموو فۆرمەکە"
+
+#: includes/views/admin-tab-design.php:29
+msgid "Background color for the payment button"
+msgstr "ڕەنگی پاشبنەمای دوگمەی پارەدان"
+
+#: includes/views/admin-tab-design.php:37
+msgid "Background color of the description box"
+msgstr "ڕەنگی پاشبنەمای سندووقی وەسف"
+
+#: includes/views/admin-tab-design.php:64
+msgid "Background color of the suggested amount buttons"
+msgstr "ڕەنگی پاشبنەمای دوگمەکانی بڕی پێشنیارکراو"
+
+#: includes/views/admin-reports.php:111
+msgid "Clear Filter"
+msgstr "سڕینەوەی فلتەر"
+
+#: includes/views/admin-tab-design.php:48
+msgid "Color of the amount input field label text"
+msgstr "ڕەنگی دەقی ناونیشانی خانەی بڕ"
+
+#: includes/views/admin-tab-design.php:44
+msgid "Color of the main form title text"
+msgstr "ڕەنگی دەقی ناونیشانی سەرەکی فۆرم"
+
+#: includes/views/admin-tab-design.php:60
+msgid "Color of the text inside the description box"
+msgstr "ڕەنگی دەقی ناو سندووقی وەسف"
+
+#: includes/views/admin-tab-design.php:56
+msgid "Color of the text on the payment button"
+msgstr "ڕەنگی دەقی سەر دوگمەی پارەدان"
+
+#: includes/views/admin-tab-design.php:72
+msgid "Color of the text showing minimum and maximum amount"
+msgstr "ڕەنگی ئەو دەقەی کەمترین و زۆرترین بڕ پیشان دەدات"
+
+#: includes/views/admin-tab-design.php:52
+msgid "Color of the text that user enters in the amount field"
+msgstr "ڕەنگی ئەو دەقەی بەکارهێنەر لە خانەی بڕدا دەینووسێت"
+
+#: includes/class-donations-custom-payment-admin.php:443
+msgid "Configure"
+msgstr "ڕێکخستن"
+
+#: includes/views/admin-tab-help.php:37
+msgid ""
+"Create a page (for example named \"pay\"), and place this shortcode inside "
+"it:"
+msgstr "پەڕەیەک دروستبکە (بۆ نموونە بە ناوی «pay») و ئەم شۆرتکۆدە لە ناویدا دابنێ:"
+
+#: includes/class-donations-custom-payment-reports.php:428
+msgid "Currency"
+msgstr "دراو"
+
+#: includes/views/admin-tab-general.php:23
+msgid "Currency:"
+msgstr "دراو:"
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:70
+msgid "Current Currency: %s"
+msgstr "دراوی ئێستا: %s"
+
+#: includes/class-donations-custom-payment-admin.php:155
+msgid "Custom Amount"
+msgstr "بڕی دڵخواز"
+
+#: includes/class-donations-custom-payment-admin.php:154
+#: includes/class-donations-custom-payment-admin.php:165
+msgid "Custom Amount Settings"
+msgstr "ڕێکخستنەکانی بڕی دڵخواز"
+
+#: includes/class-donations-custom-payment-admin.php:79
+#: includes/class-donations-custom-payment-admin.php:86
+#: includes/class-donations-custom-payment-admin.php:134
+#: includes/class-donations-custom-payment-helpers.php:305
+msgid "Custom Payment"
+msgstr "پارەدانی تایبەت"
+
+#: includes/class-donations-custom-payment-admin.php:424
+msgid "Custom Payment Fee"
+msgstr "کرێی پارەدانی تایبەت"
+
+#: includes/views/admin-reports.php:83
+msgid "Custom Range"
+msgstr "ماوەی دڵخواز"
+
+#: includes/class-donations-custom-payment-reports.php:425
+#: includes/views/admin-reports-table.php:55
+msgid "Customer Name"
+msgstr "ناوی کڕیار"
+
+#: includes/class-donations-custom-payment-reports.php:431
+#: includes/views/admin-reports-table.php:64
+msgid "Date"
+msgstr "بەروار"
+
+#: includes/views/admin-tab-design.php:36
+msgid "Description Box"
+msgstr "سندووقی وەسف"
+
+#: includes/views/admin-tab-design.php:59
+msgid "Description Text"
+msgstr "دەقی وەسف"
+
+#: includes/views/admin-tab-content.php:99
+msgid "Description Text:"
+msgstr "دەقی وەسف:"
+
+#: includes/views/admin-tab-content.php:103
+msgid ""
+"Description text displayed below the amount field. You can write useful "
+"information, guidance, or necessary warnings here."
+msgstr ""
+"دەقی وەسف کە لە ژێر خانەی بڕەکە پیشان دەدرێت. دەتوانیت زانیاری بەسوود، "
+"ڕێنمایی یان ئاگاداری پێویست لێرە بنووسیت."
+
+#: includes/class-donations-custom-payment-core.php:174
+msgid ""
+"Donations & Custom Payment requires WooCommerce to be installed and "
+"activated."
+msgstr "بەخشین و پارەدانی تایبەت پێویستی بە دامەزراندن و چالاککردنی ووکۆمێرس هەیە."
+
+#: includes/views/admin-tab-help.php:28
+msgid "Donations / fundraising:"
+msgstr "بەخشین / کۆکردنەوەی یارمەتی:"
+
+#: includes/views/admin-tab-help.php:104
+msgid ""
+"Each installment becomes its own separate order, linked to the others only "
+"by the shared tracking code."
+msgstr ""
+"هەر قیستێک دەبێتە داواکارییەکی جیاوازی خۆی، کە تەنها بە کۆدی بەدواداچوونی "
+"هاوبەش بە ئەوانی تر دەبەسترێتەوە."
+
+#: includes/class-donations-custom-payment-reports.php:426
+#: includes/views/admin-reports-table.php:56
+msgid "Email"
+msgstr "ئیمەیڵ"
+
+#: includes/class-donations-custom-payment-helpers.php:229
+msgid "Error adding to cart. Please try again."
+msgstr "هەڵە لە زیادکردن بۆ سەبەتەی کڕین. تکایە دووبارە هەوڵ بدەرەوە."
+
+#: includes/views/admin-tab-help.php:76
+msgid "Example - donation campaign"
+msgstr "نموونە - کەمپەینی بەخشین"
+
+#: includes/views/admin-tab-help.php:72
+msgid "Example - installment payment"
+msgstr "نموونە - پارەدانی قیستی"
+
+#. translators: %s is the minimum amount example
+#: includes/views/form-front.php:70
+msgid "Example: %s"
+msgstr "نموونە: %s"
+
+#: includes/views/form-front.php:117
+msgid "Example: MOB-AHM"
+msgstr "نموونە: MOB-AHM"
+
+#: includes/views/form-front.php:101
+msgid "Example: Second installment"
+msgstr "نموونە: قیستی دووەم"
+
+#: includes/views/admin-tab-content.php:149
+msgid ""
+"Example: Thank you for your generous support! Your payment has been "
+"received."
+msgstr "نموونە: سوپاس بۆ پشتیوانییە دڵفراوانەکەت! پارەدانەکەت وەرگیرا."
+
+#: includes/views/admin-reports.php:117
+msgid "Export CSV"
+msgstr "هەناردەکردنی CSV"
+
+#: includes/views/admin-tab-design.php:24
+msgid "Form Background"
+msgstr "پاشبنەمای فۆرم"
+
+#: includes/views/admin-tab-design.php:43
+msgid "Form Title"
+msgstr "ناونیشانی فۆرم"
+
+#: includes/views/admin-tab-content.php:72
+msgid "Form Title:"
+msgstr "ناونیشانی فۆرم:"
+
+#: includes/views/admin-reports.php:89
+msgid "From:"
+msgstr "لە بەرواری:"
+
+#: includes/views/admin-tab-content.php:62
+#: includes/views/admin-tab-content.php:63
+msgid "Hide"
+msgstr "شاردنەوە"
+
+#: includes/views/admin-settings-page.php:89
+msgid ""
+"In this example, the amount 55000 is automatically placed in the amount "
+"field."
+msgstr "لەم نموونەیەدا بڕی 55000 بە شێوەی خۆکار لە خانەی بڕەکە دادەنرێت."
+
+#: includes/views/admin-tab-help.php:29
+msgid "Installment payments:"
+msgstr "پارەدانی قیستی:"
+
+#: includes/views/admin-tab-help.php:102
+msgid ""
+"Installments are tracked by code, not counted automatically. The plugin "
+"groups payments that share a code, but it does not calculate \"how many "
+"installments remain\" for you - you read that from the grouped list."
+msgstr ""
+"قیستەکان بە کۆد بەدواداچوونیان بۆ دەکرێت، نەک بە خۆکار ژمێردرێن. "
+"پێوەکراوەکە ئەو پارەدانانە کۆدەکاتەوە کە کۆدێکی هاوبەشیان هەیە، بەڵام "
+"«چەند قیست ماوە» بۆت ناژمێرێت - ئەوە لە لیستە کۆکراوەکەوە دەیخوێنیتەوە."
+
+#: includes/views/admin-tab-content.php:120
+msgid "Label displayed above the payment purpose field (you can use emojis)"
+msgstr ""
+"ئەو ناونیشانەی لە سەرووی خانەی مەبەستی پارەدان پیشان دەدرێت (دەتوانیت "
+"ئیمۆجی بەکاربهێنیت)"
+
+#: includes/views/admin-tab-content.php:132
+msgid "Label displayed above the tracking code field (you can use emojis)"
+msgstr ""
+"ئەو ناونیشانەی لە سەرووی خانەی کۆدی بەدواداچوون پیشان دەدرێت (دەتوانیت "
+"ئیمۆجی بەکاربهێنیت)"
+
+#: includes/views/admin-tab-content.php:86
+msgid "Label for the amount input field (you can use emojis)"
+msgstr "ناونیشانی خانەی نووسینی بڕ (دەتوانیت ئیمۆجی بەکاربهێنیت)"
+
+#: includes/views/admin-reports.php:81
+msgid "Last Month"
+msgstr "مانگی ڕابردوو"
+
+#: includes/views/admin-tab-general.php:67
+msgid "Last Updated:"
+msgstr "دوایین نوێکردنەوە:"
+
+#: includes/views/admin-reports.php:80
+msgid "Last Week"
+msgstr "هەفتەی ڕابردوو"
+
+#: includes/views/admin-reports.php:82
+msgid "Last Year"
+msgstr "ساڵی ڕابردوو"
+
+#: includes/views/admin-tab-help.php:77
+msgid "Leave the amount out so supporters choose it, and use a campaign code:"
+msgstr "بڕەکە دامەنێ تا پشتیوانەکان خۆیان هەڵیبژێرن، و کۆدێکی کەمپەین بەکاربهێنە:"
+
+#: includes/views/admin-tab-general.php:25
+msgid "Left"
+msgstr "چەپ"
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:60
+msgid "Maximum Amount (%s)"
+msgstr "زۆرترین بڕ (%s)"
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:43
+msgid "Maximum Amount (%s):"
+msgstr "زۆرترین بڕ (%s):"
+
+#: includes/views/admin-tab-content.php:89
+msgid "Maximum Text:"
+msgstr "دەقی زۆرترین:"
+
+#: includes/views/admin-tab-general.php:47
+msgid "Maximum payment amount by users"
+msgstr "زۆرترین بڕی پارەدان لەلایەن بەکارهێنەران"
+
+#. translators: %s is the maximum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:219
+msgid "Maximum payment amount is %s."
+msgstr "زۆرترین بڕی پارەدان %s ـە."
+
+#: includes/class-donations-custom-payment-helpers.php:338
+msgid "Maximum:"
+msgstr "زۆرترین:"
+
+#. translators: %s is the currency name
+#: includes/views/admin-settings-page.php:54
+msgid "Minimum Amount (%s)"
+msgstr "کەمترین بڕ (%s)"
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:33
+msgid "Minimum Amount (%s):"
+msgstr "کەمترین بڕ (%s):"
+
+#: includes/views/admin-tab-content.php:88
+msgid "Minimum Text:"
+msgstr "دەقی کەمترین:"
+
+#: includes/views/admin-tab-general.php:37
+msgid "Minimum payment amount by users"
+msgstr "کەمترین بڕی پارەدان لەلایەن بەکارهێنەران"
+
+#. translators: %s is the minimum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:215
+msgid "Minimum payment amount is %s."
+msgstr "کەمترین بڕی پارەدان %s ـە."
+
+#: includes/class-donations-custom-payment-helpers.php:337
+msgid "Minimum:"
+msgstr "کەمترین:"
+
+#: includes/views/admin-tab-general.php:78
+msgid "Name displayed in cart and invoice"
+msgstr "ئەو ناوەی لە سەبەتەی کڕین و پسوولەدا پیشان دەدرێت"
+
+#: includes/views/admin-reports.php:102
+msgid "Name, email, order #, amount, code or \"Payment For\"..."
+msgstr "ناو، ئیمەیڵ، ژمارەی داواکاری، بڕ، کۆد یان «پارەدان بۆ»..."
+
+#: includes/views/admin-reports-table.php:182
+#: includes/views/admin-reports-table.php:185
+msgid "Next →"
+msgstr "دواتر ←"
+
+#: includes/class-donations-custom-payment-assets.php:187
+#: includes/views/admin-tab-general.php:100
+msgid "No Image"
+msgstr "وێنە نییە"
+
+#: includes/views/admin-reports-table.php:118
+msgid ""
+"No orders have been registered in the selected time range or with the "
+"searched keyword."
+msgstr ""
+"هیچ داواکارییەک لە ماوەی کاتی هەڵبژێردراو یان بە وشەی گەڕاوە تۆمار "
+"نەکراوە."
+
+#: includes/views/admin-settings-page.php:101
+msgid "Note:"
+msgstr "تێبینی:"
+
+#: includes/views/admin-settings-page.php:98
+msgid ""
+"Note: the \"Payment For\" field must be enabled in the settings for the "
+"description to be filled in."
+msgstr ""
+"تێبینی: بۆ پڕبوونەوەی وەسفەکە، دەبێت خانەی «پارەدان بۆ» لە ڕێکخستنەکاندا "
+"چالاک بکرێت."
+
+#: includes/views/admin-tab-content.php:64
+msgid "Optional"
+msgstr "ئارەزوومەندانە"
+
+#: includes/class-donations-custom-payment-reports.php:424
+#: includes/views/admin-reports-table.php:54
+msgid "Order Number"
+msgstr "ژمارەی داواکاری"
+
+#: includes/views/admin-tab-help.php:92
+msgid ""
+"Orders created through this plugin are also marked in the WooCommerce "
+"Orders list (the \"Custom Payment\" column shows the code), so you can "
+"spot them at a glance."
+msgstr ""
+"ئەو داواکارییانەی لە ڕێگەی ئەم پێوەکراوەوە دروست دەکرێن لە لیستی "
+"داواکارییەکانی ووکۆمێرسیشدا نیشانە دەکرێن (ستوونی «پارەدانی تایبەت» کۆدەکە "
+"پیشان دەدات)، تا بە یەک تەماشا بیانناسیتەوە."
+
+#: includes/views/admin-tab-help.php:52
+msgid "Parameter"
+msgstr "پارامەتر"
+
+#: includes/views/admin-tab-design.php:28
+msgid "Payment Button"
+msgstr "دوگمەی پارەدان"
+
+#: includes/views/admin-tab-design.php:55
+msgid "Payment Button Text"
+msgstr "دەقی دوگمەی پارەدان"
+
+#: includes/views/admin-tab-content.php:74
+msgid "Payment Button Text:"
+msgstr "دەقی دوگمەی پارەدان:"
+
+#: includes/class-donations-custom-payment-form.php:289
+#: includes/class-donations-custom-payment-form.php:327
+#: includes/class-donations-custom-payment-reports.php:430
+#: includes/views/admin-reports-table.php:62
+msgid "Payment For"
+msgstr "پارەدان بۆ"
+
+#: includes/views/admin-tab-help.php:101
+msgid ""
+"Payments are collected under a single virtual product (\"Custom "
+"Payment\"). They are not linked to your real store products, so product "
+"stock is not reduced and the amount does not appear under a specific "
+"product in WooCommerce sales reports."
+msgstr ""
+"پارەدانەکان لەژێر یەک بەرهەمی مەجازی («پارەدانی تایبەت») کۆدەکرێنەوە. "
+"ئەوان بە بەرهەمە ڕاستەقینەکانی فرۆشگاکەتەوە نەبەستراون، بۆیە کۆگای بەرهەم "
+"کەم ناکرێتەوە و بڕەکە لە ڕاپۆرتەکانی فرۆشی ووکۆمێرسدا لەژێر بەرهەمێکی "
+"دیاریکراو دەرناکەوێت."
+
+#. translators: %1$s is minimum amount, %2$s is maximum amount, %3$s is currency name
+#: includes/class-donations-custom-payment-assets.php:83
+msgid "Please enter a valid amount between %1$s and %2$s %3$s."
+msgstr "تکایە بڕێکی دروست لە نێوان %1$s و %2$s %3$s بنووسە."
+
+#: includes/class-donations-custom-payment-helpers.php:211
+msgid "Please enter an amount."
+msgstr "تکایە بڕێک بنووسە."
+
+#. translators: %s is the maximum amount with currency
+#: includes/class-donations-custom-payment-helpers.php:221
+msgid "Please fill in the payment purpose field."
+msgstr "تکایە خانەی مەبەستی پارەدان پڕبکەرەوە."
+
+#: includes/class-donations-custom-payment-helpers.php:223
+msgid "Please fill in the tracking code field."
+msgstr "تکایە خانەی کۆدی بەدواداچوون پڕبکەرەوە."
+
+#: includes/class-donations-custom-payment-form.php:189
+msgid "Please install and activate WooCommerce plugin first."
+msgstr "تکایە سەرەتا پێوەکراوی ووکۆمێرس دابمەزرێنە و چالاکی بکە."
+
+#: includes/class-donations-custom-payment-helpers.php:225
+msgid "Please wait a moment and try again."
+msgstr "تکایە کەمێک چاوەڕێ بکە و دووبارە هەوڵ بدەرەوە."
+
+#: includes/class-donations-custom-payment-admin.php:287
+#: includes/class-donations-custom-payment-form.php:116
+msgid "Plugin error: Helper class not found."
+msgstr "هەڵەی پێوەکراو: کڵاسی یاریدەدەر نەدۆزرایەوە."
+
+#: includes/views/admin-tab-general.php:25
+msgid "Position:"
+msgstr "شوێن:"
+
+#: includes/views/admin-tab-help.php:67
+msgid "Pre-fills the \"Payment For\" field."
+msgstr "خانەی «پارەدان بۆ» پێشوەخت پڕدەکاتەوە."
+
+#: includes/views/admin-tab-help.php:59
+msgid "Pre-fills the amount field."
+msgstr "خانەی بڕ پێشوەخت پڕدەکاتەوە."
+
+#: includes/views/admin-tab-help.php:63
+msgid "Pre-fills the tracking code (installment contract or campaign)."
+msgstr "کۆدی بەدواداچوون (گرێبەستی قیستی یان کەمپەین) پێشوەخت پڕدەکاتەوە."
+
+#: includes/views/admin-tab-content.php:104
+#: includes/views/admin-tab-content.php:152
+msgid "Press Enter for new line. Simple HTML is supported."
+msgstr "بۆ دێڕی نوێ Enter دابگرە. HTML ی سادە پشتگیری دەکرێت."
+
+#: includes/views/admin-tab-general.php:93
+msgid "Product Image:"
+msgstr "وێنەی بەرهەم:"
+
+#: includes/views/admin-tab-general.php:73
+msgid "Product Name:"
+msgstr "ناوی بەرهەم:"
+
+#: includes/views/admin-tab-general.php:62
+msgid "Product does not exist"
+msgstr "بەرهەم بوونی نییە"
+
+#: includes/views/admin-tab-general.php:60
+msgid "Product exists"
+msgstr "بەرهەم بوونی هەیە"
+
+#: includes/views/admin-tab-general.php:106
+msgid "Product image displayed in cart and invoice"
+msgstr "وێنەی بەرهەم کە لە سەبەتەی کڕین و پسوولەدا پیشان دەدرێت"
+
+#: includes/class-donations-custom-payment-admin.php:428
+msgid "Products related to custom payment form"
+msgstr "بەرهەمە پەیوەندیدارەکان بە فۆرمی پارەدانی تایبەت"
+
+#: includes/views/admin-tab-general.php:104
+msgid "Remove Image"
+msgstr "لابردنی وێنە"
+
+#: includes/views/admin-reports.php:34
+msgid "Reporting System Status:"
+msgstr "دۆخی سیستەمی ڕاپۆرت:"
+
+#: includes/class-donations-custom-payment-admin.php:175
+#: includes/class-donations-custom-payment-admin.php:176
+#: includes/class-donations-custom-payment-admin.php:192
+#: includes/views/admin-settings-page.php:29
+msgid "Reports"
+msgstr "ڕاپۆرتەکان"
+
+#: includes/views/admin-tab-content.php:119
+msgid "Require \"Payment For\" Field:"
+msgstr "پێویستکردنی خانەی «پارەدان بۆ»:"
+
+#: includes/views/admin-tab-content.php:131
+msgid "Require \"Tracking Code\" Field:"
+msgstr "پێویستکردنی خانەی «کۆدی بەدواداچوون»:"
+
+#: includes/views/admin-tab-content.php:64
+msgid "Required"
+msgstr "پێویست"
+
+#: includes/views/admin-tab-general.php:25
+msgid "Right"
+msgstr "ڕاست"
+
+#: includes/views/admin-tab-general.php:66
+msgid "SKU:"
+msgstr "ناسنامەی بەرهەم (SKU):"
+
+#: includes/views/admin-settings-page.php:136
+msgid "Save Settings"
+msgstr "پاشەکەوتکردنی ڕێکخستنەکان"
+
+#: includes/class-donations-custom-payment-helpers.php:209
+msgid "Security error. Please try again."
+msgstr "هەڵەی ئاسایش. تکایە دووبارە هەوڵ بدەرەوە."
+
+#: includes/views/admin-tab-general.php:103
+msgid "Select Image"
+msgstr "هەڵبژاردنی وێنە"
+
+#. translators: %s is the example amounts
+#: includes/views/admin-tab-general.php:122
+msgid "Separate suggested amounts with commas. Example: %s"
+msgstr "بڕە پێشنیارکراوەکان بە کۆما لێک جیابکەرەوە. نموونە: %s"
+
+#: includes/views/admin-tab-help.php:73
+msgid ""
+"Set the amount of each installment and use one unique code for the whole "
+"purchase:"
+msgstr "بڕی هەر قیستێک دیاری بکە و بۆ هەموو کڕینەکە یەک کۆدی بێهاوتا بەکاربهێنە:"
+
+#: includes/class-donations-custom-payment-admin.php:166
+msgid "Settings"
+msgstr "ڕێکخستنەکان"
+
+#: includes/class-donations-custom-payment-admin.php:143
+msgid "Settings saved successfully!"
+msgstr "ڕێکخستنەکان بە سەرکەوتوویی پاشەکەوتکران!"
+
+#: includes/views/admin-tab-general.php:86
+msgid "Short Description:"
+msgstr "وەسفی کورت:"
+
+#: includes/views/admin-tab-general.php:89
+msgid "Short product description displayed in cart"
+msgstr "وەسفی کورتی بەرهەم کە لە سەبەتەی کڕیندا پیشان دەدرێت"
+
+#: includes/views/admin-tab-content.php:62
+#: includes/views/admin-tab-content.php:63
+msgid "Show"
+msgstr "پیشاندان"
+
+#: includes/views/admin-tab-content.php:118
+msgid "Show \"Payment For\" Field:"
+msgstr "پیشاندانی خانەی «پارەدان بۆ»:"
+
+#: includes/views/admin-tab-content.php:130
+msgid "Show \"Tracking Code\" Field:"
+msgstr "پیشاندانی خانەی «کۆدی بەدواداچوون»:"
+
+#: includes/views/admin-tab-content.php:108
+msgid "Show Description:"
+msgstr "پیشاندانی وەسف:"
+
+#: includes/views/admin-tab-content.php:73
+msgid "Show Form Title:"
+msgstr "پیشاندانی ناونیشانی فۆرم:"
+
+#: includes/views/admin-tab-content.php:87
+msgid "Show Min/Max Information:"
+msgstr "پیشاندانی زانیاری کەمترین/زۆرترین:"
+
+#: includes/views/admin-tab-content.php:75
+msgid "Show Suggested Amounts:"
+msgstr "پیشاندانی بڕە پێشنیارکراوەکان:"
+
+#: includes/views/admin-tab-content.php:143
+msgid "Show Thank-You Message:"
+msgstr "پیشاندانی پەیامی سوپاس:"
+
+#. translators: %1$s: first order number on this page, %2$s: last order number on this page, %3$s: total number of orders
+#: includes/views/admin-reports-table.php:131
+msgid "Showing %1$s to %2$s of %3$s orders"
+msgstr "پیشاندانی %1$s تا %2$s لە %3$s داواکاری"
+
+#: includes/class-donations-custom-payment-reports.php:432
+#: includes/views/admin-reports-table.php:65
+msgid "Status"
+msgstr "دۆخ"
+
+#: includes/views/admin-tab-general.php:58
+msgid "Status:"
+msgstr "دۆخ:"
+
+#: includes/views/admin-reports.php:53
+msgid "Successful Orders"
+msgstr "داواکارییە سەرکەوتووەکان"
+
+#: includes/views/admin-tab-content.php:76
+msgid "Suggested Amounts Text:"
+msgstr "دەقی بڕە پێشنیارکراوەکان:"
+
+#: includes/views/admin-tab-general.php:116
+msgid "Suggested Amounts:"
+msgstr "بڕە پێشنیارکراوەکان:"
+
+#: includes/views/admin-tab-design.php:63
+msgid "Suggested Buttons"
+msgstr "دوگمە پێشنیارکراوەکان"
+
+#: includes/views/admin-tab-design.php:67
+msgid "Suggested Buttons Text"
+msgstr "دەقی دوگمە پێشنیارکراوەکان"
+
+#: includes/views/admin-settings-page.php:64
+msgid "Suggested Options"
+msgstr "بژاردە پێشنیارکراوەکان"
+
+#: includes/views/admin-tab-general.php:24
+msgid "Symbol:"
+msgstr "هێما:"
+
+#: includes/views/admin-tab-design.php:68
+msgid "Text color inside the suggested amount buttons"
+msgstr "ڕەنگی دەقی ناو دوگمەکانی بڕی پێشنیارکراو"
+
+#: includes/views/admin-tab-content.php:76
+msgid "Text displayed above the suggested amount buttons"
+msgstr "ئەو دەقەی لە سەرووی دوگمەکانی بڕی پێشنیارکراو پیشان دەدرێت"
+
+#: includes/views/admin-tab-content.php:89
+msgid "Text displayed before the maximum amount"
+msgstr "ئەو دەقەی پێش زۆرترین بڕ پیشان دەدرێت"
+
+#: includes/views/admin-tab-content.php:88
+msgid "Text displayed before the minimum amount"
+msgstr "ئەو دەقەی پێش کەمترین بڕ پیشان دەدرێت"
+
+#: includes/views/admin-tab-content.php:74
+msgid "Text displayed on the payment button (you can use emojis)"
+msgstr "ئەو دەقەی لەسەر دوگمەی پارەدان پیشان دەدرێت (دەتوانیت ئیمۆجی بەکاربهێنیت)"
+
+#: includes/views/admin-tab-content.php:147
+msgid "Thank-You Message:"
+msgstr "دەقی پەیامی سوپاس:"
+
+#: includes/views/admin-tab-content.php:144
+msgid "Thank-You Title:"
+msgstr "ناونیشانی پەیامی سوپاس:"
+
+#: includes/views/admin-tab-content.php:151
+msgid "The body text of the thank-you box."
+msgstr "دەقی سەرەکی سندووقی سوپاس."
+
+#: includes/views/admin-tab-content.php:144
+msgid "The heading of the thank-you box (you can use emojis)"
+msgstr "ناونیشانی سندووقی سوپاس (دەتوانیت ئیمۆجی بەکاربهێنیت)"
+
+#: includes/views/admin-tab-help.php:89
+msgid ""
+"The tracking code is what ties related payments together. Give every "
+"installment of one purchase (or every payment of one campaign) the same "
+"code. Then, in the Reports page, search that code to see all related "
+"payments side by side, with their total and count."
+msgstr ""
+"کۆدی بەدواداچوون ئەو شتەیە کە پارەدانە پەیوەندیدارەکان بەیەکەوە "
+"دەبەستێتەوە. هەموو قیستەکانی یەک کڕین (یان هەموو پارەدانەکانی یەک کەمپەین) "
+"هەمان کۆدیان بدەرێ. پاشان لە پەڕەی ڕاپۆرتەکاندا ئەو کۆدە بگەڕێ تا هەموو "
+"پارەدانە پەیوەندیدارەکان بەلای یەکەوە، لەگەڵ کۆ و ژمارەیان، ببینیت."
+
+#: includes/views/admin-tab-help.php:103
+msgid ""
+"There is no automatic recurring charge. Each installment is paid manually "
+"by the customer (most local gateways do not allow charging a card without "
+"the customer present). Send them the next installment link when it is due."
+msgstr ""
+"هیچ کەمکردنەوەیەکی خۆکاری دووبارەبووەوە نییە. هەر قیستێک بە دەستی لەلایەن "
+"کڕیارەوە دەدرێت (زۆربەی دەروازە ناوخۆییەکان ڕێگە نادەن کارتێک بەبێ "
+"ئامادەبوونی کڕیار کەم بکرێتەوە). لینکی قیستی داهاتوو لە کاتی گەیشتنیدا بۆی "
+"بنێرە."
+
+#. translators: %s is the currency name
+#: includes/views/admin-tab-general.php:125
+msgid "These amounts will be displayed in your current currency (%s)."
+msgstr "ئەم بڕانە بە دراوی ئێستات (%s) پیشان دەدرێن."
+
+#: includes/views/admin-tab-general.php:26
+msgid ""
+"These settings are read from WooCommerce. For changes, refer to "
+"WooCommerce settings."
+msgstr ""
+"ئەم ڕێکخستنانە لە ووکۆمێرسەوە دەخوێنرێنەوە. بۆ گۆڕانکاری، سەردانی "
+"ڕێکخستنەکانی ووکۆمێرس بکە."
+
+#: includes/views/admin-tab-general.php:80
+msgid "This name is read from the existing product in WooCommerce."
+msgstr "ئەم ناوە لە بەرهەمە هەبووەکەی ناو ووکۆمێرس خوێنراوەتەوە."
+
+#: includes/views/admin-tab-help.php:25
+msgid ""
+"This plugin adds a form where visitors enter a custom amount and pay it "
+"through WooCommerce. It is ideal for two use cases:"
+msgstr ""
+"ئەم پێوەکراوە فۆرمێک زیاد دەکات کە سەردانکەران بڕێکی دڵخواز دەنووسن و لە "
+"ڕێگەی ووکۆمێرسەوە پارەی دەدەن. بۆ دوو بەکارهێنان گونجاوە:"
+
+#: includes/views/admin-settings-page.php:83
+msgid "This plugin supports links containing amounts. Example:"
+msgstr "ئەم پێوەکراوە پشتگیری لینکی بڕدار دەکات. نموونە:"
+
+#: includes/views/admin-tab-help.php:81
+msgid ""
+"Tip: to use the code parameter, no visible field is required - a code in "
+"the link is captured automatically. Turn on the \"Tracking Code\" field "
+"(in the Texts tab) only if you also want customers to type it themselves."
+msgstr ""
+"ئامۆژگاری: بۆ بەکارهێنانی پارامەتری code هیچ خانەیەکی دیار پێویست نییە - "
+"کۆدی ناو لینکەکە بە خۆکار تۆمار دەکرێت. خانەی «کۆدی بەدواداچوون» (لە تابی "
+"دەقەکان) تەنها کاتێک چالاک بکە کە بتەوێت کڕیارەکانیش خۆیان بینووسن."
+
+#: includes/views/admin-tab-content.php:72
+msgid "Title displayed at the top of the form (you can use emojis)"
+msgstr ""
+"ئەو ناونیشانەی لە سەرەوەی فۆرمەکە پیشان دەدرێت (دەتوانیت ئیمۆجی "
+"بەکاربهێنیت)"
+
+#: includes/views/admin-settings-page.php:77
+msgid "To display the payment form on any page or post, use the shortcode below:"
+msgstr ""
+"بۆ پیشاندانی فۆرمی پارەدان لە هەر پەڕە یان بابەتێک، ئەم شۆرتکۆدەی خوارەوە "
+"بەکاربهێنە:"
+
+#: includes/views/admin-settings-page.php:102
+msgid ""
+"To use this feature, create a page or post with the name \"pay\" or any "
+"name you want, and place the shortcode in it."
+msgstr ""
+"بۆ بەکارهێنانی ئەم تایبەتمەندییە، پەڕەیەک یان بابەتێک بە ناوی «pay» یان "
+"هەر ناوێکی دڵخواز دروستبکە و شۆرتکۆدەکەی تێدا دابنێ."
+
+#: includes/views/admin-reports.php:93
+msgid "To:"
+msgstr "بۆ بەرواری:"
+
+#: includes/views/admin-reports.php:79
+msgid "Today"
+msgstr "ئەمڕۆ"
+
+#: includes/class-donations-custom-payment-helpers.php:227
+msgid "Too many attempts. Please wait a minute and try again."
+msgstr "ژمارەی هەوڵەکان زۆرە. تکایە دوای خولەکێک دووبارە هەوڵ بدەرەوە."
+
+#: includes/views/admin-reports.php:59
+msgid "Total Sales"
+msgstr "کۆی فرۆش"
+
+#: includes/class-donations-custom-payment-form.php:296
+#: includes/class-donations-custom-payment-form.php:332
+#: includes/class-donations-custom-payment-reports.php:429
+#: includes/views/admin-reports-table.php:59
+msgid "Tracking Code"
+msgstr "کۆدی بەدواداچوون"
+
+#: includes/views/admin-tab-design.php:104
+#: includes/views/admin-tab-design.php:106
+msgid "Transparency:"
+msgstr "شەفافیەت:"
+
+#: includes/views/admin-reports.php:36
+msgid "Using HPOS tables (New)"
+msgstr "بەکارهێنانی خشتەکانی HPOS (نوێ)"
+
+#: includes/views/admin-reports.php:38
+msgid "Using traditional WordPress tables"
+msgstr "بەکارهێنانی خشتە نەریتییەکانی وۆردپرێس"
+
+#: includes/views/admin-reports-table.php:107
+msgid "View"
+msgstr "بینین"
+
+#: includes/views/admin-tab-help.php:53
+msgid "What it does"
+msgstr "چی دەکات"
+
+#: includes/views/admin-tab-content.php:119
+msgid "Whether filling the payment purpose field is mandatory"
+msgstr "ئایا پڕکردنەوەی خانەی مەبەستی پارەدان پێویست بێت یان نا"
+
+#: includes/views/admin-tab-content.php:131
+msgid ""
+"Whether filling the tracking code field is mandatory (only applies when "
+"the field is shown)"
+msgstr ""
+"ئایا پڕکردنەوەی خانەی کۆدی بەدواداچوون پێویستە (تەنها کاتێک خانەکە پیشان "
+"دەدرێت جێبەجێ دەبێت)"
+
+#: includes/views/admin-tab-content.php:108
+msgid "Whether to show description text in the form or not"
+msgstr "ئایا دەقی وەسف لە فۆرمەکەدا پیشان بدرێت یان نا"
+
+#: includes/views/admin-tab-content.php:87
+msgid ""
+"Whether to show minimum and maximum amount information below the input "
+"field"
+msgstr "ئایا زانیاری کەمترین و زۆرترین بڕ لە ژێر خانەکە پیشان بدرێت یان نا"
+
+#: includes/views/admin-tab-content.php:143
+msgid "Whether to show the custom thank-you message after payment"
+msgstr "ئایا پەیامی سوپاسی تایبەت دوای پارەدان پیشان بدرێت یان نا"
+
+#: includes/views/admin-tab-content.php:73
+msgid "Whether to show the form title or not"
+msgstr "ئایا ناونیشانی فۆرمەکە پیشان بدرێت یان نا"
+
+#: includes/views/admin-tab-content.php:75
+msgid "Whether to show the suggested amount buttons on the form"
+msgstr "ئایا دوگمەکانی بڕی پێشنیارکراو لە فۆرمەکەدا پیشان بدرێن یان نا"
+
+#: includes/views/admin-settings-page.php:92
+msgid ""
+"You can also pass an optional description that pre-fills the \"Payment "
+"For\" field:"
+msgstr ""
+"هەروەها دەتوانیت وەسفێکی ئارەزوومەندانە بنێریت کە خانەی «پارەدان بۆ» "
+"پێشوەخت پڕدەکاتەوە:"
+
+#: includes/views/admin-tab-help.php:46
+msgid ""
+"You can pre-fill the form through the link you send to customers. Three "
+"optional parameters are supported:"
+msgstr ""
+"دەتوانیت فۆرمەکە لە ڕێگەی ئەو لینکەی بۆ کڕیاران دەنێریت پێشوەخت "
+"پڕبکەیتەوە. سێ پارامەتری ئارەزوومەندانە پشتگیری دەکرێن:"
+
+#: includes/class-donations-custom-payment-reports.php:395
+msgid "You do not have permission to export reports."
+msgstr "دەسەڵاتی هەناردەکردنی ڕاپۆرتەکانت نییە."
+
+#: includes/class-donations-custom-payment-reports.php:572
+msgid "You do not have permission to view reports."
+msgstr "دەسەڵاتی بینینی ڕاپۆرتەکانت نییە."
+
+#: includes/views/admin-tab-help.php:29
+msgid "a customer pays a purchase in several parts, one payment at a time."
+msgstr "کڕیارێک کڕینێک بە چەند بەشەوە، هەر جارە یەک پارەدان، دەدات."
+
+#: includes/views/admin-tab-help.php:28
+msgid "supporters choose how much to give."
+msgstr "پشتیوانەکان خۆیان بڕی یارمەتییەکە هەڵدەبژێرن."
+
+#: includes/views/admin-reports-table.php:145
+#: includes/views/admin-reports-table.php:148
+msgid "← Previous"
+msgstr "← پێشوو"
+
+#: includes/views/admin-settings-page.php:28
+msgid "⚙️ Custom Amount Settings"
+msgstr "⚙️ ڕێکخستنەکانی بڕی دڵخواز"
+
+#: includes/views/admin-settings-page.php:110
+msgid "⚙️ General Settings"
+msgstr "⚙️ ڕێکخستنە گشتییەکان"
+
+#: includes/views/admin-tab-help.php:99
+msgid "⚠️ Good to know (limitations)"
+msgstr "⚠️ باشە بزانیت (سنوورداریەکان)"
+
+#: includes/views/admin-tab-general.php:113
+msgid "⚡ Suggested Amounts"
+msgstr "⚡ بڕە پێشنیارکراوەکان"
+
+#: includes/class-donations-custom-payment-helpers.php:332
+msgid "⚡ Suggested Amounts:"
+msgstr "⚡ بڕە پێشنیارکراوەکان:"
+
+#: includes/views/admin-tab-design.php:130
+msgid "✨ Text Colors"
+msgstr "✨ ڕەنگی دەقەکان"
+
+#: includes/views/admin-settings-page.php:113
+msgid "❓ Guide"
+msgstr "❓ ڕێنمایی"
+
+#: includes/class-donations-custom-payment-helpers.php:324
+msgid "🎉 Thank you for your payment!"
+msgstr "🎉 سوپاس بۆ پارەدانەکەت!"
+
+#: includes/views/admin-tab-content.php:139
+msgid "🎉 Thank-You Message"
+msgstr "🎉 پەیامی سوپاس"
+
+#: includes/views/admin-tab-design.php:119
+msgid "🎨 Background Colors"
+msgstr "🎨 ڕەنگەکانی پاشبنەما"
+
+#: includes/views/admin-settings-page.php:112
+msgid "🎨 Colors and Design"
+msgstr "🎨 ڕەنگ و دیزاین"
+
+#: includes/views/admin-tab-content.php:69
+msgid "🏷️ Titles & Button"
+msgstr "🏷️ ناونیشانەکان و دوگمە"
+
+#: includes/views/admin-tab-help.php:23
+msgid "💡 What this plugin does"
+msgstr "💡 ئەم پێوەکراوە چی دەکات"
+
+#: includes/class-donations-custom-payment-helpers.php:313
+msgid "💰 Amount (in Tomans)"
+msgstr "💰 بڕ (بە تمەن)"
+
+#: includes/views/admin-tab-content.php:83
+msgid "💰 Amount Field"
+msgstr "💰 خانەی بڕ"
+
+#: includes/views/admin-tab-general.php:18
+msgid "💰 Amount Settings"
+msgstr "💰 ڕێکخستنەکانی بڕ"
+
+#: includes/views/admin-tab-general.php:21
+msgid "💱 Current Currency Information"
+msgstr "💱 زانیاری دراوی ئێستا"
+
+#: includes/class-donations-custom-payment-helpers.php:307
+msgid "💳 Payment Form"
+msgstr "💳 فۆرمی پارەدان"
+
+#: includes/views/admin-tab-content.php:96
+msgid "📄 Description"
+msgstr "📄 وەسف"
+
+#: includes/views/admin-reports.php:76
+msgid "📅 Time Filter:"
+msgstr "📅 فلتەری کات:"
+
+#: includes/views/admin-tab-general.php:56
+msgid "📋 Current Product Information"
+msgstr "📋 زانیاری بەرهەمی ئێستا"
+
+#: includes/views/admin-tab-content.php:115
+msgid "📝 \"Payment For\" Field"
+msgstr "📝 خانەی «پارەدان بۆ»"
+
+#: includes/views/admin-tab-help.php:35
+msgid "📝 Basic usage"
+msgstr "📝 بەکارهێنانی بنەڕەتی"
+
+#: includes/views/admin-settings-page.php:76
+msgid "📝 How to Use:"
+msgstr "📝 چۆنیەتی بەکارهێنان:"
+
+#: includes/class-donations-custom-payment-helpers.php:319
+msgid "📝 Payment For:"
+msgstr "📝 پارەدان بۆ:"
+
+#: includes/views/admin-settings-page.php:111
+msgid "📝 Texts and Titles"
+msgstr "📝 دەق و ناونیشانەکان"
+
+#: includes/views/admin-reports.php:99
+msgid "🔍 Search:"
+msgstr "🔍 گەڕان:"
+
+#: includes/views/admin-tab-content.php:127
+msgid "🔖 \"Tracking Code\" Field"
+msgstr "🔖 خانەی «کۆدی بەدواداچوون»"
+
+#: includes/class-donations-custom-payment-helpers.php:322
+msgid "🔖 Tracking Code:"
+msgstr "🔖 کۆدی بەدواداچوون:"
+
+#: includes/views/admin-tab-help.php:87
+msgid "🔖 Tracking code &amp; reports"
+msgstr "🔖 کۆدی بەدواداچوون و ڕاپۆرتەکان"
+
+#: includes/views/admin-tab-help.php:44
+msgid "🔗 Smart payment links"
+msgstr "🔗 لینکی زیرەکی پارەدان"
+
+#: includes/views/admin-settings-page.php:81
+msgid "🔗 Support for links containing amounts"
+msgstr "🔗 پشتگیری لینکی بڕدار"
+
+#: includes/views/admin-reports-table.php:117
+msgid "😔 No orders found"
+msgstr "😔 هیچ داواکارییەک نەدۆزرایەوە"
+
+#: includes/class-donations-custom-payment-helpers.php:309
+msgid "🚀 Continue Payment"
+msgstr "🚀 بەردەوامبوونی پارەدان"
+
+#: includes/views/admin-tab-general.php:53
+msgid "🛒 Product Settings"
+msgstr "🛒 ڕێکخستنەکانی بەرهەم"
+
