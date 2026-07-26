@@ -14,7 +14,7 @@ Let visitors pay a custom amount through WooCommerce - perfect for donations, fu
 
 == Description ==
 
-**Donations & Custom Payment** is a comprehensive WooCommerce donation and custom payment plugin that creates flexible payment forms with custom amounts. Perfect for charities, non-profits, crowdfunding campaigns, and businesses that want to offer pay-what-you-want options.
+**Donations & Custom Amount for WooCommerce** is a comprehensive WooCommerce donation and custom-payment plugin that creates flexible payment forms with custom amounts. Perfect for charities, non-profits, crowdfunding campaigns, and businesses that want to offer pay-what-you-want options.
 
 **Key Features:**
 * **WooCommerce Donation System**: Seamless integration with WooCommerce for secure payments
@@ -22,7 +22,7 @@ Let visitors pay a custom amount through WooCommerce - perfect for donations, fu
 * **Pay What You Want**: Allow customers to choose their own payment amount
 * **Flexible Payment Options**: Set minimum and maximum amounts with preset buttons
 * **Donation Management**: Track and manage all donations through WooCommerce
-* **Multi-language Support**: Fully translatable with Persian and English included
+* **Multi-language Support**: Ships fully translated in 7 languages (English, Persian, Kurdish, German, Spanish, French, Arabic)
 * **Color Customization**: Complete control over colors with alpha transparency
 * **Admin Reports**: Track orders and sales with filtering options
 * **Mobile Responsive**: Works perfectly on all devices
@@ -34,7 +34,7 @@ Let visitors pay a custom amount through WooCommerce - perfect for donations, fu
 * 💸 **Pay What You Want**: Allow customers to choose their own amount
 * 🎨 **Advanced Color Controls**: Colors with transparency support
 * 📊 **Comprehensive Reports**: Order tracking with date filtering
-* 🌐 **Internationalization**: Ready for translation (Persian & English)
+* 🌐 **Internationalization**: Ships fully translated in 7 languages
 * ⚙️ **Easy Configuration**: User-friendly admin panel
 * 📱 **Mobile Friendly**: Responsive design for all devices
 
@@ -63,7 +63,7 @@ Simply use the shortcode `[donations_custom_payment_form]` anywhere you want to 
 1. Upload the plugin files to the `/wp-content/plugins/donations-custom-payment` directory
 2. Activate the plugin through the 'Plugins' screen in WordPress
 3. Make sure WooCommerce is installed and activated
-4. Configure the plugin from the "Custom Payment" menu in your WordPress dashboard
+4. Configure the plugin from the "Custom Amount" menu in your WordPress dashboard
 5. Add the shortcode `[donations_custom_payment_form]` to any page or post
 
 == Frequently Asked Questions ==
@@ -78,7 +78,7 @@ Yes! The plugin includes advanced color customization with transparency support 
 
 = Is the plugin translatable? =
 
-Yes, the plugin is fully translation-ready and includes Persian and English translations out of the box.
+Yes, the plugin is fully translation-ready and ships in 7 languages (English, Persian, Kurdish, German, Spanish, French and Arabic) out of the box.
 
 = Can I track orders? =
 
