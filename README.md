@@ -40,11 +40,9 @@ No new payment gateway, no complex setup — it works with the gateways you alre
 
 ## 📸 Screenshots
 
-> _Add your own screenshots to `.github/screenshots/` and they will appear here._
-
-| Payment form | Reports | Settings |
-| :---: | :---: | :---: |
-| ![Form](.github/screenshots/form.png) | ![Reports](.github/screenshots/reports.png) | ![Settings](.github/screenshots/settings.png) |
+| Reports | Settings |
+| :---: | :---: |
+| ![Reports](.github/screenshots/reports.png) | ![Settings](.github/screenshots/settings.png) |
 
 ## ✅ Requirements
 

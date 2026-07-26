@@ -39,11 +39,9 @@
 
 ## 📸 تصاویر
 
-> _تصاویر خودتان را در `.github/screenshots/` بگذارید تا اینجا نمایش داده شوند._
-
-| فرم پرداخت | گزارش‌ها | تنظیمات |
-| :---: | :---: | :---: |
-| ![فرم](.github/screenshots/form.png) | ![گزارش‌ها](.github/screenshots/reports.png) | ![تنظیمات](.github/screenshots/settings.png) |
+| گزارش‌ها | تنظیمات |
+| :---: | :---: |
+| ![گزارش‌ها](.github/screenshots/reports.png) | ![تنظیمات](.github/screenshots/settings.png) |
 
 ## ✅ پیش‌نیازها
 

@@ -39,11 +39,9 @@
 
 ## 📸 وێنەکان
 
-> _وێنەکانی خۆت لە `.github/screenshots/` دابنێ تا لێرە پیشان بدرێن._
-
-| فۆرمی پارەدان | ڕاپۆرتەکان | ڕێکخستنەکان |
-| :---: | :---: | :---: |
-| ![فۆرم](.github/screenshots/form.png) | ![ڕاپۆرت](.github/screenshots/reports.png) | ![ڕێکخستن](.github/screenshots/settings.png) |
+| ڕاپۆرتەکان | ڕێکخستنەکان |
+| :---: | :---: |
+| ![ڕاپۆرت](.github/screenshots/reports.png) | ![ڕێکخستن](.github/screenshots/settings.png) |
 
 ## ✅ پێویستییەکان
 
